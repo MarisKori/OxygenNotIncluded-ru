@@ -18,171 +18,171 @@ textarea.main {
   box-sizing: border-box;
 }
 
-	body {
-		margin: 0;
-		padding: 0;
-		font-family: Arial, sans-serif;
-		background-color: #000;
-		color: #999;
-		/* display: flex;
-		flex-direction: column;
-		height: 100vh; */
-		min-height: 100vh;
-	}
-	.header, .footer {
-		background-color: #151515;
-		color: #999;
-		text-align: center;
-		padding: 5px 0;
-		position: fixed;
-		left: 0;
-		right: 0;
-		height: 50px;
-	}
-	.header {
-		top: 0;
-		padding-top: 0;
-		height:70px;
-	}
-	.footer {
-		bottom: 0;
-		height:60px;
-	}
-	.content {
-		/* flex-grow: 1; */
-		padding-top: 60px; 
-		padding-bottom: 60px; 
-		overflow: hidden; /* clearfix */
-		*/ overflow: auto;
-		display: flex;
-		flex-direction: column;
-		flex-grow: 1; */
-	}
-	
+  body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #000;
+    color: #999;
+    /* display: flex;
+    flex-direction: column;
+    height: 100vh; */
+    min-height: 100vh;
+  }
+  .header, .footer {
+    background-color: #151515;
+    color: #999;
+    text-align: center;
+    padding: 5px 0;
+    position: fixed;
+    left: 0;
+    right: 0;
+    height: 50px;
+  }
+  .header {
+    top: 0;
+    padding-top: 0;
+    height:70px;
+  }
+  .footer {
+    bottom: 0;
+    height:60px;
+  }
+  .content {
+    /* flex-grow: 1; */
+    padding-top: 60px; 
+    padding-bottom: 60px; 
+    overflow: hidden; /* clearfix */
+    */ overflow: auto;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1; */
+  }
+  
 .content::after { /* clearfix */
   content: "";
   display: table;
   clear: both;
 }
-	
-		.textarea-section {
-			/* flex: 1; */  /* Takes 1/3 of the available space */
-			float: left;
-			width: 100%;
-			padding: 20px;
-			padding-bottom: 0;
-			/* min-height: calc(33.33%); */
-		}
-		.other-section {
-			/* flex: 2; */ /* Takes 2/3 of the available space */
-			float: left;
-			width: 100%;
-			padding: 20px;
-			padding-top: 0;
-			/* background-color: #000;  Just for visibility */
-		}
-		textarea {
-			width: 100%;
-			height: 180px;
-			/* box-sizing: border-box; */
-			background-color: #111;
-			color: #0f0;
-		}
+  
+    .textarea-section {
+      /* flex: 1; */  /* Takes 1/3 of the available space */
+      float: left;
+      width: 100%;
+      padding: 20px;
+      padding-bottom: 0;
+      /* min-height: calc(33.33%); */
+    }
+    .other-section {
+      /* flex: 2; */ /* Takes 2/3 of the available space */
+      float: left;
+      width: 100%;
+      padding: 20px;
+      padding-top: 0;
+      /* background-color: #000;  Just for visibility */
+    }
+    textarea {
+      width: 100%;
+      height: 180px;
+      /* box-sizing: border-box; */
+      background-color: #111;
+      color: #0f0;
+    }
 
-	
-	button {
-	margin: 5px;
-	padding: 10px 15px;
-	border: none;
-	background-color: #4CAF50;
-	color: white;
-	cursor: pointer;
-	}
-	button.disabled {
-	background-color: #666;
-	color: #999;
-	}
-	button.disabled:hover {
-	background-color: #555;
-	color: #888;
-	}
-	button:hover {
-		background-color: #45a049;
-	}
-	
+  
+  button {
+  margin: 5px;
+  padding: 10px 15px;
+  border: none;
+  background-color: #4CAF50;
+  color: white;
+  cursor: pointer;
+  }
+  button.disabled {
+  background-color: #666;
+  color: #999;
+  }
+  button.disabled:hover {
+  background-color: #555;
+  color: #888;
+  }
+  button:hover {
+    background-color: #45a049;
+  }
+  
 /* Modal styles */
 .modal {
-	display: none; 
-	position: fixed; 
-	z-index: 1; 
-	left: 0;
-	top: 0;
-	width: 100%;
-	height: 100%;
-	overflow: auto;
-	background-color: rgba(0,0,0,0.4); 
-	padding-top: 60px;
+  display: none; 
+  position: fixed; 
+  z-index: 1; 
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  overflow: auto;
+  background-color: rgba(0,0,0,0.4); 
+  padding-top: 60px;
 }
 
 .modal-content {
-	background-color: #222;
-	color:#fff;
-	margin: 5% auto;
-	padding: 20px;
-	border: 1px solid #888;
-	width: 80%;
+  background-color: #222;
+  color:#fff;
+  margin: 5% auto;
+  padding: 20px;
+  border: 1px solid #888;
+  width: 80%;
 }
 
 .close {
-	color: #aaa;
-	float: right;
-	font-size: 28px;
-	font-weight: bold;
+  color: #aaa;
+  float: right;
+  font-size: 28px;
+  font-weight: bold;
 }
 
 .close:hover,
 .close:focus {
-	color: black;
-	text-decoration: none;
-	cursor: pointer;
+  color: black;
+  text-decoration: none;
+  cursor: pointer;
 }
 .version {
-	padding:0;
-	margin:0;
-	font-size:12px;
-	position: relative;
-	top: -6px; /* Смещение на 5 пикселей вверх */
+  padding:0;
+  margin:0;
+  font-size:12px;
+  position: relative;
+  top: -6px; /* Смещение на 5 пикселей вверх */
 }
 
 .noImageButton {
-	/* border: none; /* Убирает стандартные границы кнопки */
-	height: 20px; /* Высота кнопки */
-	width: 45px; /* Ширина кнопки */
-	line-height: 9px; /* Вертикальное центрирование текста */
-	font-size: 12px; /* Размер шрифта */
-	padding: 0
+  /* border: none; /* Убирает стандартные границы кнопки */
+  height: 20px; /* Высота кнопки */
+  width: 45px; /* Ширина кнопки */
+  line-height: 9px; /* Вертикальное центрирование текста */
+  font-size: 12px; /* Размер шрифта */
+  padding: 0
 }
 
 .imageButton {
-	background-image: url('data:image/jpeg;base64,ВАША_СТРОКА_BASE64_ЗДЕСЬ');
-	background-size: cover; /* Подгоняет размер изображения под размер кнопки */
-	border: none; /* Убирает стандартные границы кнопки */
-	height: 20px; /* Высота кнопки */
-	width: 45px; /* Ширина кнопки */
+  background-image: url('data:image/jpeg;base64,ВАША_СТРОКА_BASE64_ЗДЕСЬ');
+  background-size: cover; /* Подгоняет размер изображения под размер кнопки */
+  border: none; /* Убирает стандартные границы кнопки */
+  height: 20px; /* Высота кнопки */
+  width: 45px; /* Ширина кнопки */
 }
 
 .klei-img {
-	width: 13px;
-	height: 20px;
-	display: inline-block;
-	background-image: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAA0AAAAUCAIAAADZUCB4AAAB/UlEQVQoz42ST0hUURSHv3vfOG+yZh5T0DBpCRlRCYVUq/64KISE/ghZ0CIEs0Uy0MJq0SI3LYYogpCMNhm1kfa1CgoikDLalC0EpWR0bJxsnMn33r3vtpixmaygb3fP/bg/7jlH6N5WfbjP7Tgtc9nI9ZPBzmNL3f2UUSry4Ib88BSQAEIA4keJ+oTX2cMy9rORsrTsASAKC37nxcCJl491Y6+t50O/bkOAQQAmFlfbd5Wr1pfJukdXqKGcC6AbNlUeXizYQ5f4nXKuqBaUigynKc3+1atizUyLqTf8Qc0/PBfQjU1u3yCRdf/0rIlxa3oK0E3NbuoO9YmVnjABYKKOfbdf5uYAnWxcSt2uVSWA8oHAWUtp1n6YFsUCECQaalUJUCoAJhrDiojPo/bIPZRaoVrXdidlPmtNTobevRKFHH5RZD9ZmZzMz8uZaREY4yTlxKgEvDNXWVr0jnd7py6Xbr0E8F29pUVv3ibnMkFzSyXX1K/2ui6gdejti0qzDxwNPxkkFDJrYtbHsWUv6hgnbj++iQkwBggSG/wjZ429ytgRf197ZQ9QvigVRW7KOOvlQh4QxUL4fgrQbeeC5MbqfOVcxj2fBtAq2HrIxOJ+14BqT+G51b7I79/CwwOEw3rHXpnNqLYT1vh7tWe/f7BDKE/OfwWE7m3lP/gJRtrMBiWZ2QwAAAAASUVORK5CYII=);
+  width: 13px;
+  height: 20px;
+  display: inline-block;
+  background-image: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAA0AAAAUCAIAAADZUCB4AAAB/UlEQVQoz42ST0hUURSHv3vfOG+yZh5T0DBpCRlRCYVUq/64KISE/ghZ0CIEs0Uy0MJq0SI3LYYogpCMNhm1kfa1CgoikDLalC0EpWR0bJxsnMn33r3vtpixmaygb3fP/bg/7jlH6N5WfbjP7Tgtc9nI9ZPBzmNL3f2UUSry4Ib88BSQAEIA4keJ+oTX2cMy9rORsrTsASAKC37nxcCJl491Y6+t50O/bkOAQQAmFlfbd5Wr1pfJukdXqKGcC6AbNlUeXizYQ5f4nXKuqBaUigynKc3+1atizUyLqTf8Qc0/PBfQjU1u3yCRdf/0rIlxa3oK0E3NbuoO9YmVnjABYKKOfbdf5uYAnWxcSt2uVSWA8oHAWUtp1n6YFsUCECQaalUJUCoAJhrDiojPo/bIPZRaoVrXdidlPmtNTobevRKFHH5RZD9ZmZzMz8uZaREY4yTlxKgEvDNXWVr0jnd7py6Xbr0E8F29pUVv3ibnMkFzSyXX1K/2ui6gdejti0qzDxwNPxkkFDJrYtbHsWUv6hgnbj++iQkwBggSG/wjZ429ytgRf197ZQ9QvigVRW7KOOvlQh4QxUL4fgrQbeeC5MbqfOVcxj2fBtAq2HrIxOJ+14BqT+G51b7I79/CwwOEw3rHXpnNqLYT1vh7tWe/f7BDKE/OfwWE7m3lP/gJRtrMBiWZ2QwAAAAASUVORK5CYII=);
 }
 
 .old-mem-img {
-	width: 20px;
-	height: 20px;
-	display: inline-block;
-	background-image: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAAAAACo4kLRAAABoUlEQVQY0wXBS08TURgG4PebczrTqSPThtIOFS9RQ6FBJBiticbEhSEYFiauDQlbN/4QdvwCoyv3JnIxriTGKBet9RJEaJHWdjB0Wpm2Z845Pg8ta/QhlWIG0cnKB2c+zUArEiR2yqlrURB1uS2P12fOc0DrnWdszB88FyMFTb3DPIeh+5uzk0mA0ObvS6k7Gux+2F7+/LC6umEOqe679YlKmMgaae9s03n13BZP68z5UTh1dd8Cb9vi4vRSMTNifcsxFRnCdr/zoOs7MTXEWUIpuvUi+l10qhxh3XW9cuHf1gLhSqZSyJZa7G4tGI4Plqt7t6cpOmkFNTFg0svtRvyGjnxtHtWrXpyIx07zmGMfvOHYCxrMYOMITdXy2ayE57aOgxqE97MtXIRGmk1uJYPtzJM5K/+4tBg++OidSXH+trn5yL759ej6p+LrXGo4OUJaGn5nbiCBoAGYMwAqkeyT0clOHXQADexOaSAARR1+6UKfNIgBTcmBnuSKjHzuL/KH9+ZrUqyJSFj7f3qMFiZ+ZS5vfGH10JLu7uio1pb4D5adumixIH++AAAAAElFTkSuQmCC);
+  width: 20px;
+  height: 20px;
+  display: inline-block;
+  background-image: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAAAAACo4kLRAAABoUlEQVQY0wXBS08TURgG4PebczrTqSPThtIOFS9RQ6FBJBiticbEhSEYFiauDQlbN/4QdvwCoyv3JnIxriTGKBet9RJEaJHWdjB0Wpm2Z845Pg8ta/QhlWIG0cnKB2c+zUArEiR2yqlrURB1uS2P12fOc0DrnWdszB88FyMFTb3DPIeh+5uzk0mA0ObvS6k7Gux+2F7+/LC6umEOqe679YlKmMgaae9s03n13BZP68z5UTh1dd8Cb9vi4vRSMTNifcsxFRnCdr/zoOs7MTXEWUIpuvUi+l10qhxh3XW9cuHf1gLhSqZSyJZa7G4tGI4Plqt7t6cpOmkFNTFg0svtRvyGjnxtHtWrXpyIx07zmGMfvOHYCxrMYOMITdXy2ayE57aOgxqE97MtXIRGmk1uJYPtzJM5K/+4tBg++OidSXH+trn5yL759ej6p+LrXGo4OUJaGn5nbiCBoAGYMwAqkeyT0clOHXQADexOaSAARR1+6UKfNIgBTcmBnuSKjHzuL/KH9+ZrUqyJSFj7f3qMFiZ+ZS5vfGH10JLu7uio1pb4D5adumixIH++AAAAAElFTkSuQmCC);
 }
 
 .klei-img, .old-mem-img, input {
@@ -191,21 +191,21 @@ textarea.main {
 }
 
 .klei-text {
-	color:#f94;
+  color:#f94;
 }
 .mem-text {
-	color:#66f;
+  color:#66f;
 }
 
 .help {
-	width:50%;
-	margin-left: auto;
-	margin-right: auto;
+  width:50%;
+  margin-left: auto;
+  margin-right: auto;
 }
 
 .stx_map {
   position: absolute;
-	left: 0;
+  left: 0;
   top: 59px;
 }
 
@@ -215,13 +215,13 @@ textarea.main {
     width: 100%;
   }
 }
-	
+  
 </style>
 <script src="diff.min.js"></script>
 </head>
 <body>
-	<div class="header">
-	<script>
+  <div class="header">
+  <script> console.log('Started page script...');
 
 for(let i=0;i<db.length;i++) {
   const row = db[i];
@@ -242,130 +242,131 @@ document.querySelector('.header').appendChild(canvas);
 
 // Добавляем обработчик клика
 canvas.addEventListener('click', (event) => {
-	// Получаем координату клика относительно canvas
-	const rect = canvas.getBoundingClientRect();
-	const x = event.clientX - rect.left;
-	
-	// Вычисляем номер элемента
-	const elementWidth = canvas.width / db.length;
-	const elementIndex = Math.floor(x / elementWidth);
-	
-	// Вызываем функцию с номером элемента
-	GoToElement(elementIndex);
+  // Получаем координату клика относительно canvas
+  const rect = canvas.getBoundingClientRect();
+  const x = event.clientX - rect.left;
+  
+  // Вычисляем номер элемента
+  const elementWidth = canvas.width / db.length;
+  const elementIndex = Math.floor(x / elementWidth);
+  
+  // Вызываем функцию с номером элемента
+  GoToElement(elementIndex);
 });
 
-	</script>
-		<button id="btnSettings">Настройки</button>
-		<button id="btnImport">Импорт</button>
-		<button id="btnExport">Сохр./Экспорт</button><br>
-    <span class="version">v0.13</span><br>
-		<!--button>About</button>
-		<button>Contact</button-->
+  </script>
+    <button id="btnSettings">Настройки</button>
+    <button id="btnImport">Импорт</button>
+    <button id="btnExport">Сохр./Экспорт</button>
+		<label style="font-size:12px"><input type=checkbox id="is_export_all" onchange="OnExportAllChange()"> Захватить всё (иначе только своё)</label><br>
+    <span class="version">v0.14</span><br>
+    <!--button>About</button>
+    <button>Contact</button-->
   <!-- Settings content -->
-		<!-- The Modal -->
-		<div id="modalSettings" class="modal">
+    <!-- The Modal -->
+    <div id="modalSettings" class="modal">
 
-			<!-- Modal content -->
-			<div class="modal-content">
-				<span class="close">&times;</span>
-				<p>asdSome settings can be changed here.</p>
-			</div>
+      <!-- Modal content -->
+      <div class="modal-content">
+        <span class="close">&times;</span>
+        <p>asdSome settings can be changed here.</p>
+      </div>
 
-		</div>
+    </div>
 <script>
 
 let mapElementWidth = canvas.width / db.length;
 
 // подготовка для раскраски
 function PrepareDbForMap() {
-	function getBeginning(s) {
-		let m = s.match(/^[^\.]+\.[^\.]+\.[^\.]+/);
-		if (!m) return s;
-		return m[0];
-	}
-	let col_mode = false;
-	let current_prefix = getBeginning(db[0].msgctxt);
-	db.forEach((obj, index) => {
-		let prefix = getBeginning(obj.msgctxt);
-		if (prefix !== current_prefix) {
-			current_prefix = prefix;
-			col_mode = !col_mode;
-		}
-		if (col_mode) obj.is_col_map_element = true;
-	});
+  function getBeginning(s) {
+    let m = s.match(/^[^\.]+\.[^\.]+\.[^\.]+/);
+    if (!m) return s;
+    return m[0];
+  }
+  let col_mode = false;
+  let current_prefix = getBeginning(db[0].msgctxt);
+  db.forEach((obj, index) => {
+    let prefix = getBeginning(obj.msgctxt);
+    if (prefix !== current_prefix) {
+      current_prefix = prefix;
+      col_mode = !col_mode;
+    }
+    if (col_mode) obj.is_col_map_element = true;
+  });
 }
 PrepareDbForMap();
 
 
 // Отрисовываем элементы
 function UpdateMapCanvas(perc_cursor) {
-	const canvasHeight = canvas.height-3;
-	ctx.fillStyle = '#880000';
-	ctx.fillRect(0, 0, canvas.width, canvasHeight);
-	ctx.fillStyle = 'green';
-	let X1 = -1, X2 = -1; // текущий интервал прорисовки зелени
-	let XX1 = -1, XX2 = -1; // текущий интервал "разделения на зоны" (мы чередуем цвет для разных ключей)
+  const canvasHeight = canvas.height-3;
+  ctx.fillStyle = '#880000';
+  ctx.fillRect(0, 0, canvas.width, canvasHeight);
+  ctx.fillStyle = 'green';
+  let X1 = -1, X2 = -1; // текущий интервал прорисовки зелени
+  let XX1 = -1, XX2 = -1; // текущий интервал "разделения на зоны" (мы чередуем цвет для разных ключей)
   let value = 0;
   let old_value = 0;
-	db.forEach((obj, index) => {
-		// Выбираем цвет в зависимости от значения
-		value = obj.msgstr === '' ? 0 : 1;
+  db.forEach((obj, index) => {
+    // Выбираем цвет в зависимости от значения
+    value = obj.msgstr === '' ? 0 : 1;
     if (obj.msgstr === obj.basic) value = 0.5;
     
-		let x1 = Math.round(index * mapElementWidth);
-		let x2 = Math.round((index+1) * mapElementWidth);
-		if (value) {
+    let x1 = Math.round(index * mapElementWidth);
+    let x2 = Math.round((index+1) * mapElementWidth);
+    if (value) {
       if (old_value === 0) old_value = value;
-		
-			//ctx.fillStyle = value ? 'green' : 'red';
-			
-			// Рисуем вертикальную линию
-			
-			if (X2 + 1 >= x1 && old_value == value) { //интервал примыкает
-				X2 = x2; // расширяем
-			} else {
-				if (X2 > 0) {
-					ctx.fillStyle = (old_value === 1 ? 'green' : '#D70');
-					ctx.fillRect(X1, 0, X2-X1+1, canvasHeight);
-				}
-				//next
-				X1 = x1;
-				X2 = x2;
-			}
-			
+    
+      //ctx.fillStyle = value ? 'green' : 'red';
+      
+      // Рисуем вертикальную линию
+      
+      if (X2 + 1 >= x1 && old_value == value) { //интервал примыкает
+        X2 = x2; // расширяем
+      } else {
+        if (X2 > 0) {
+          ctx.fillStyle = (old_value === 1 ? 'green' : '#D70');
+          ctx.fillRect(X1, 0, X2-X1+1, canvasHeight);
+        }
+        //next
+        X1 = x1;
+        X2 = x2;
+      }
+      
       old_value = value;
-			
-			/*if (x1 === x0) { // already filled
-				x1++;
-			}
-			if (x1 > x2) return; // already drawn
-			let w = x2 - x1 + 1;
-			x0 = x2;
-			
-			ctx.fillRect(index * mapElementWidth, 0, w, canvasHeight);*/
-		}
-		if (obj.is_col_map_element) { // нужно закрасить фиолетовым
-			if (XX2 + 1 >= x1) { //интервал примыкает
-				XX2 = x2; // расширяем
-			} else {
-				if (XX2 > 0) {
-					ctx.fillStyle = '#ff00ff';
-					ctx.fillRect(XX1, canvasHeight, XX2-XX1+1, 3);
-				}
-				//next
-				XX1 = x1;
-				XX2 = x2;
-			}
-		}
-	});
-	if (X2 > 0) {
-		ctx.fillStyle = (old_value === 1 ? 'green' : '#D70');
-		ctx.fillRect(X1, 0, X2-X1+1, canvasHeight);
-	}
-	if (XX2 > 0) {
-		ctx.fillStyle = '#ff00ff';
-		ctx.fillRect(XX1, canvasHeight, XX2-XX1+1, 3);
-	}
+      
+      /*if (x1 === x0) { // already filled
+        x1++;
+      }
+      if (x1 > x2) return; // already drawn
+      let w = x2 - x1 + 1;
+      x0 = x2;
+      
+      ctx.fillRect(index * mapElementWidth, 0, w, canvasHeight);*/
+    }
+    if (obj.is_col_map_element) { // нужно закрасить фиолетовым
+      if (XX2 + 1 >= x1) { //интервал примыкает
+        XX2 = x2; // расширяем
+      } else {
+        if (XX2 > 0) {
+          ctx.fillStyle = '#ff00ff';
+          ctx.fillRect(XX1, canvasHeight, XX2-XX1+1, 3);
+        }
+        //next
+        XX1 = x1;
+        XX2 = x2;
+      }
+    }
+  });
+  if (X2 > 0) {
+    ctx.fillStyle = (old_value === 1 ? 'green' : '#D70');
+    ctx.fillRect(X1, 0, X2-X1+1, canvasHeight);
+  }
+  if (XX2 > 0) {
+    ctx.fillStyle = '#ff00ff';
+    ctx.fillRect(XX1, canvasHeight, XX2-XX1+1, 3);
+  }
   if (perc_cursor !== undefined) {
     ctx.fillStyle = 'yellow';
     X1 = Math.round(canvas.width * perc_cursor);
@@ -376,9 +377,9 @@ function UpdateMapCanvas(perc_cursor) {
 UpdateMapCanvas();
 
 window.addEventListener('resize', () => {
-	canvas.width = window.innerWidth;
-	mapElementWidth = canvas.width / db.length;
-	UpdateMapCanvas();
+  canvas.width = window.innerWidth;
+  mapElementWidth = canvas.width / db.length;
+  UpdateMapCanvas();
 });
 
 
@@ -391,103 +392,103 @@ let RESULT_MODEL = false;
 let _modal_uid_str = '';
 let _modal_uid_save_process = false;
 function DoModal(html, _uid) {
-	if (IS_MODAL) return;
-	
-	//Попытка просто восстановить кешированное окно
-	if (html === true) {
-		if (_modal_uid_str === _uid) { // Совпало! Просто восстанавливаем старое окно
-			modal.style.display = 'block';
-			footer.style.display = 'none';
-			IS_MODAL = true;
-			return;
-		}
-		// иначе запоминаем uid, т.к. следующий вызов будет настоящий
-		_modal_uid_save_process = true;
-		_modal_uid_str = _uid;
-		return;
-	}
-	
-	if (_modal_uid_save_process !== true) _modal_uid_str = '';
-	_modal_uid_save_process = false;
-	
-	IS_MODAL = true;
-	modalContent.innerHTML = '<span class="close">&times;</span>' + html;
-	var spanClose = document.getElementsByClassName('close')[0];
-	// When the user clicks on <span> (x), close the modal
-	spanClose.onclick = function() {
-		CloseModal()
-	}	
-	//RESULT_MODEL = true;
-	modal.style.display = 'block';
-	footer.style.display = 'none';
+  if (IS_MODAL) return;
+  
+  //Попытка просто восстановить кешированное окно
+  if (html === true) {
+    if (_modal_uid_str === _uid) { // Совпало! Просто восстанавливаем старое окно
+      modal.style.display = 'block';
+      footer.style.display = 'none';
+      IS_MODAL = true;
+      return;
+    }
+    // иначе запоминаем uid, т.к. следующий вызов будет настоящий
+    _modal_uid_save_process = true;
+    _modal_uid_str = _uid;
+    return;
+  }
+  
+  if (_modal_uid_save_process !== true) _modal_uid_str = '';
+  _modal_uid_save_process = false;
+  
+  IS_MODAL = true;
+  modalContent.innerHTML = '<span class="close">&times;</span>' + html;
+  var spanClose = document.getElementsByClassName('close')[0];
+  // When the user clicks on <span> (x), close the modal
+  spanClose.onclick = function() {
+    CloseModal()
+  } 
+  //RESULT_MODEL = true;
+  modal.style.display = 'block';
+  footer.style.display = 'none';
   /* return new Promise(resolve => {
     let clock = setInterval(() => {
-			if (!IS_MODAL) {
-				resolve(RESULT_MODEL);
-			}
+      if (!IS_MODAL) {
+        resolve(RESULT_MODEL);
+      }
     }, 100);
   }); */
 }
 function CloseModal(result) { //console.log("CloseModal()")
-	if (!IS_MODAL) return console.log('err: закрытие модального окна, когда оно не открыто');
-	RESULT_MODEL = result;
-	IS_MODAL = false;
-	modal.style.display = 'none';
-	footer.style.display = 'block';
+  if (!IS_MODAL) return console.log('err: закрытие модального окна, когда оно не открыто');
+  RESULT_MODEL = result;
+  IS_MODAL = false;
+  modal.style.display = 'none';
+  footer.style.display = 'block';
 }
 
 let SETTINGS = {}
 var btn = document.getElementById('btnSettings');
 // When the user clicks the button, open the modal 
 btn.onclick = function() {
-	DoModal('<p>'
-		+'<input type=checkbox id="settings_show_block_num"'+(SETTINGS.show_block_num?' checked':'')+'> Показывать номер блока в загловке<br>'
-		+'<input type=checkbox id="settings_is_short_h3"'+(SETTINGS.is_short_h3?' checked':'')+'> Укороченный заголовк (без STRINGS)<br>'
+  DoModal('<p>'
+    +'<input type=checkbox id="settings_show_block_num"'+(SETTINGS.show_block_num?' checked':'')+'> Показывать номер блока в загловке<br>'
+    +'<input type=checkbox id="settings_is_short_h3"'+(SETTINGS.is_short_h3?' checked':'')+'> Укороченный заголовк (без STRINGS)<br>'
     +'<input type=checkbox id="settings_is_autosave"'+(SETTINGS.is_autosave?' checked':'')+'> Автосохранение при смене блока<br>'
     +'<input type=checkbox id="settings_is_next_problem"'+(SETTINGS.is_next_problem?' checked':'')+'> Кнопки пред/сдед переводят на пустоту<br>'
-		+'<button onclick="SettingsApply()">Принять</button>'
-		+'</p>'
-		+'<div class="help"><h4>Небольшая справка по клавишам</h4><ul style="text-align:left;">\n'
-		+'<li>Ctrl+S - сохранить/экспорт.</li>'
-		+'<li>Esc - закрытие диалога.</li>'
-		+'<li>Alt+X - обрамить выделенный текст <font color=#C38802>тёмно-золотистым</font>.</li>'
-		+'<li>Alt+Z - обрамить выделенный текст <font color=#999999>серым</font>.</li>'
-		+'<li>Ctrl+стрелки - обрамить следующим/предыдущим тегом из списка в оригинале на английском.</li>'
-		+'</ul><h4>Цвета</h4><ul style="text-align:left;">'
-		+'<li><font class="klei-text">Лениво-оранжевый текст</font> - машинный перевод от Klei.</li>'
-		+'<li><font class="mem-text">Ностальгически-синий текст</font> - старая память от предыдущих вики-переводов, в обратном хронологическом порядке.</li>'
-		+'<li><font color=#f00>Красный ключ</font> - несовпадение ссылок. Если он мигает, то не совпадает их количество, что делает блок перевода полностью нерабочим в игре.</li>'
-		+'<li><font color=#ff0>Жёлтый перевод</font> - импортированный перевод с выключенной опцией "считать своим". Такой перевод не будет сохранён или экспортирован. При следующем обновлении страницы он исчезнет.</li>'
-		+'<li><font color='+MAY_COLORS[0]+'>Добавленный</font>, <font color='+MAY_COLORS[1]+'>удалённый</font> и <font color='+MAY_COLORS[3]+'>пере</font><font color='+MAY_COLORS[2]+'>мещённый</font> тексты - результат работы алгоритма Майерса.</li>'
-		+'</ul><h4>Поиск</h4>'
-		+'В поиске по ключам можно добавить параметры, зарпещающие вхождения некоторых фраз. Это делается по аналогии с поиском в гугле: через пробел ставится знак "-", сразу после которого запрещённая подстрока.<br>Например: <code style="background-color:black">BUILDINGS.PREFABS -.FACADES.</code>'
-		+'<h4>Карта</h4>'
-		+'На карте зелёным указаны переведённые блоки. Оранжевым - восстановленные из памяти блоки (но текст будет синий). Розовый назначается чётным новым ключам 3-го уровня в алфавитном порядке, то есть сплошная розовая зона или зона без цвета - это, скорее всего, блоки одной категории. Карта кликабельна.'
-		+'</div>'
-	)
+    +'<button onclick="SettingsApply()">Принять</button>'
+    +'</p>'
+    +'<div class="help"><h4>Небольшая справка по клавишам</h4><ul style="text-align:left;">\n'
+    +'<li>Ctrl+S - сохранить/экспорт. По умолчанию только своё, а с галочкой всё непустое.</li>'
+    +'<li>Esc - закрытие диалога.</li>'
+    +'<li>Alt+X - обрамить выделенный текст <font color=#C38802>тёмно-золотистым</font>.</li>'
+    +'<li>Alt+Z - обрамить выделенный текст <font color=#999999>серым</font>.</li>'
+    +'<li>Ctrl+стрелки - обрамить следующим/предыдущим тегом из списка в оригинале на английском.</li>'
+    +'</ul><h4>Цвета</h4><ul style="text-align:left;">'
+    +'<li><font class="klei-text">Лениво-оранжевый текст</font> - машинный перевод от Klei.</li>'
+    +'<li><font class="mem-text">Ностальгически-синий текст</font> - старая память от предыдущих вики-переводов, в обратном хронологическом порядке.</li>'
+    +'<li><font color=#f00>Красный ключ</font> - несовпадение ссылок. Если он мигает, то не совпадает их количество, что делает блок перевода полностью нерабочим в игре.</li>'
+    +'<li><font color=#ff0>Жёлтый перевод</font> - импортированный перевод с выключенной опцией "считать своим". Такой перевод не будет сохранён или экспортирован. При следующем обновлении страницы он исчезнет.</li>'
+    +'<li><font color='+MAY_COLORS[0]+'>Добавленный</font>, <font color='+MAY_COLORS[1]+'>удалённый</font> и <font color='+MAY_COLORS[3]+'>пере</font><font color='+MAY_COLORS[2]+'>мещённый</font> тексты - результат работы алгоритма Майерса.</li>'
+    +'</ul><h4>Поиск</h4>'
+    +'В поиске по ключам можно добавить параметры, зарпещающие вхождения некоторых фраз. Это делается по аналогии с поиском в гугле: через пробел ставится знак "-", сразу после которого запрещённая подстрока.<br>Например: <code style="background-color:black">BUILDINGS.PREFABS -.FACADES.</code>'
+    +'<h4>Карта</h4>'
+    +'На карте зелёным указаны переведённые блоки. Оранжевым - восстановленные из памяти блоки (но текст будет синий). Розовый назначается чётным новым ключам 3-го уровня в алфавитном порядке, то есть сплошная розовая зона или зона без цвета - это, скорее всего, блоки одной категории. Карта кликабельна.'
+    +'</div>'
+  )
 }
 function SettingsApply() {
-	SETTINGS.show_block_num = document.querySelector('#settings_show_block_num').checked
-	SETTINGS.is_short_h3 = document.querySelector('#settings_is_short_h3').checked
+  SETTINGS.show_block_num = document.querySelector('#settings_show_block_num').checked
+  SETTINGS.is_short_h3 = document.querySelector('#settings_is_short_h3').checked
   SETTINGS.is_autosave = document.querySelector('#settings_is_autosave').checked
-	SETTINGS.is_next_problem = document.querySelector('#settings_is_next_problem').checked
-	localStorage.settings = JSON.stringify(SETTINGS);
-	CloseModal()
-	Show()
+  SETTINGS.is_next_problem = document.querySelector('#settings_is_next_problem').checked
+  localStorage.settings = JSON.stringify(SETTINGS);
+  CloseModal()
+  Show()
 }
 
 // When the user clicks anywhere outside of the modal, close it
 window.onclick = function(event) {
-	if (event.target == modal) {
-		CloseModal()
-	}
+  if (event.target == modal) {
+    CloseModal()
+  }
 }
 
 
 function CheckShortKeyID(key) {
-	if (!SETTINGS.is_short_h3) return key;
-	if (key.match('^STRINGS\.')) return key.substr(8);
-	return key;
+  if (!SETTINGS.is_short_h3) return key;
+  if (key.match('^STRINGS\.')) return key.substr(8);
+  return key;
 }
 
 
@@ -508,9 +509,9 @@ function UpdateVersion() {
 function FullReCountEdited(NUM_NOW) { //console.log('FullReCountEdited')
   block_version_edited = 0;
   is_started_as_edited = false;
-	for(let i=0;i<db.length;i++) {
-		let row = db[i];
-    if (row.msgstr && row.imported !== row.msgstr) {
+  for(let i=0;i<db.length;i++) {
+    let row = db[i];
+    if (IsOwnRow(row)) {
       block_version_edited++;
       if (NUM_NOW === i) is_started_as_edited = true;
     }
@@ -528,22 +529,22 @@ function QuickRedrawVersion(is_edited) { //console.log('QuickRedrawVersion', is_
 
 //Добавляем кавычки, как они должны быть в переводе
 function AddQuotes(str) {
-	let t = str.split('\n')
-	for(let i=0;i<t.length;i++) {
-		//t[i] = t[i].replace(/\\`/g, "`");
-		t[i] = '"' + t[i] + '"';
-	}
-	return t.join('\n');
+  let t = str.split('\n')
+  for(let i=0;i<t.length;i++) {
+    //t[i] = t[i].replace(/\\`/g, "`");
+    t[i] = '"' + t[i] + '"';
+  }
+  return t.join('\n');
 }
 // Удаляем кавычки
 function RemoveQuotes(str) {
-	let t = Array.isArray(str) ? str : str.trim().split('\n')
-	for(let i=0;i<t.length;i++) {
-		//t[i] = t[i].replace(/\\`/g, "`");
-		let s = t[i].trim().replace(/^"|"$/g, '');
-		t[i] = s;
-	}
-	return t.join('\n');
+  let t = Array.isArray(str) ? str : str.trim().split('\n')
+  for(let i=0;i<t.length;i++) {
+    //t[i] = t[i].replace(/\\`/g, "`");
+    let s = t[i].trim().replace(/^"|"$/g, '');
+    t[i] = s;
+  }
+  return t.join('\n');
 }
 
 
@@ -570,24 +571,43 @@ function calculateStringSize(str) {
 }
 
 
+// "Свой" (зелёный) блок: непустой, не совпадает ни с импортированным (жёлтый), ни с базовым (синий)
+function IsOwnRow(row) {
+	return row.msgstr !== '' && row.msgstr !== row.imported && row.msgstr !== row.basic;
+}
+
+function OnExportAllChange() {
+	var cb = document.getElementById('is_export_all');
+	SETTINGS.export_all = !!(cb && cb.checked);
+	localStorage.settings = JSON.stringify(SETTINGS);
+	SaveData();
+	// если окно экспорта открыто — обновляем его содержимое
+	var txt = document.querySelector('textarea.export');
+	if (txt) txt.value = exportData;
+}
+
+
 let exportData = 'asdasd';
 //Формируем строку для сохранения в localStorage
 function SaveData() { //console.log('SaveData()')
-	let save = []; // объект для сохранения
-	let arr = []; // формирование строки для экспорта
+  let save = []; // объект для сохранения
+  let arr = []; // формирование строки для экспорта
   cnt_saved = 0;
+	var cb = document.getElementById('is_export_all');
+	var is_export_all = !!(cb && cb.checked);
 	for(let i=0;i<db.length;i++) {
 		let row = db[i];
 		if (row.msgstr === '') continue;
-		if (row.msgstr === row.imported) continue;
-    //if (!row.imported && row.msgstr === row.basic) continue;
-		save.push({k:row.msgctxt, r:row.msgstr});
-		arr.push(row.msgctxt, AddQuotes(row.msgstr), ''); //пустая строка - для пропуска строки
-    cnt_saved++;
+		let is_own = IsOwnRow(row);
+		if (is_own) save.push({k:row.msgctxt, r:row.msgstr}); // в localStorage — только своё
+		if (is_own || is_export_all) {
+			arr.push(row.msgctxt, AddQuotes(row.msgstr), ''); //пустая строка - для пропуска строки
+			cnt_saved++;
+		}
 	}
-	exportData = arr.join('\n');
-	localStorage.data = JSON.stringify(save); //console.log(save)
-	localStorage.total = db.length;
+  exportData = arr.join('\n');
+  localStorage.data = JSON.stringify(save); //console.log(save)
+  localStorage.total = db.length;
   //block_version_edited = cnt_saved;
 
   // Сохраняем время записи.
@@ -610,21 +630,23 @@ function SaveData() { //console.log('SaveData()')
   UpdateVersion();
 }
 function LoadData() {
-	if (localStorage.data === undefined) return console.log('err: Cant LOAD, no data');
-	if (localStorage.total === undefined || localStorage.total != db.length)
-		return console.log('err: Cant LOAD, wrong total numer of strings'); // Запретить загружать при несовпадении базы данных
-	let save = JSON.parse(localStorage.data);
-	let j=0;
-	for (let i=0; i<save.length; i++) {
-		let trans = save[i]
-		let key = trans.k
-		while (j<db.length && db[j].msgctxt !== key) j++;
-		if (j == db.length) break;
-		db[j].msgstr = trans.r;
-	}
+  if (localStorage.data === undefined) return console.log('err: Cant LOAD, no data');
+  if (localStorage.total === undefined || localStorage.total != db.length)
+    return console.log('err: Cant LOAD, wrong total numer of strings'); // Запретить загружать при несовпадении базы данных
+  let save = JSON.parse(localStorage.data);
+  let j=0;
+  for (let i=0; i<save.length; i++) {
+    let trans = save[i]
+    let key = trans.k
+    while (j<db.length && db[j].msgctxt !== key) j++;
+    if (j == db.length) break;
+    db[j].msgstr = trans.r;
+  }
 	if (localStorage.settings !== undefined) {
 		SETTINGS = JSON.parse(localStorage.settings);
 	}
+	var cb = document.getElementById('is_export_all');
+	if (cb) cb.checked = !!SETTINGS.export_all;
   FullReCountEdited()
 }
 LoadData();
@@ -634,70 +656,70 @@ LoadData();
 var btnImport = document.getElementById('btnImport');
 // When the user clicks the button, open the modal 
 btnImport.onclick = function() {
-	//exportData = '';
-	SaveData();
-	DoModal('<p>Введите данные для объединения с текущим переводом:<br><textarea class="import" id="import_data" style="height:120px"></textarea><br>'
-		+'<input type=checkbox id="is_import_overwrite"> Перезаписать текущй перевод (иначе игнорировать)<br>'
-		+'<input type=checkbox id="is_import_mine"> Считать импортируемые строки своими (будут включены в экспорт)<br>'
-		+'<button onclick="ImportData()">Применить</button></p>'
-	);
+  //exportData = '';
+  SaveData();
+  DoModal('<p>Введите данные для объединения с текущим переводом:<br><textarea class="import" id="import_data" style="height:120px"></textarea><br>'
+    +'<input type=checkbox id="is_import_overwrite"> Перезаписать текущй перевод (иначе игнорировать)<br>'
+    +'<input type=checkbox id="is_import_mine"> Считать импортируемые строки своими (будут включены в экспорт)<br>'
+    +'<button onclick="ImportData()">Применить</button></p>'
+  );
 }
 
 function ImportData() {
-	let import_data = document.querySelector('#import_data').value;
-	let is_import_overwrite = document.querySelector('#is_import_overwrite').checked;
-	let is_import_mine = document.querySelector('#is_import_mine').checked;
-	
-	//Формируем индекс ключей (ассоциативный массив)
-	let key_idx = {};
-	for (let i=0;i<db.length;i++) key_idx[db[i].msgctxt] = i;
-	
-	//Для начала разделить данные на блоки
-	let blocks = import_data.replace(/\r/g,'').split('\n\n');
-	let err_cnt = 0;
-	let ignore_cnt = 0; ignore_cnt_eq=0; ignore_cnt_forbid=0; ignore_cnt_imp=0;
-	let done_cnt = 0;
-	//Далее необходимо по ключу выбрать только перевод
-	for(let i=0;i<blocks.length;i++) {
-		let lines = blocks[i].trim().split('\n');
-		while (lines.legnth > 0 && lines[0][0] == '#') lines.shift();
-		let key = '';
-		while (lines.length > 0) {
-			let s = lines[0]
-			lines.shift();
-			if (s.indexOf('msgctxt ') === 0) {
-				let m = s.match('"(.*)"')
-				if (m) key = m[1];
-				break;
-			}
-			if (s.indexOf('STRINGS.') === 0) {
-				key = s.trim()
-				break;
-			}
-		}
-		if (!key || lines.length==0) {console.log('err: no key!', lines); err_cnt++; continue; }
-		if (lines[0].indexOf('msgid ')===0) {
-			while (lines.length>0 && lines[0].indexOf('msgstr ')!==0) lines.shift();
-			if (lines.length>0) lines[0] = lines[0].substr(7);
-		}
-		let result = RemoveQuotes(lines)
-		let idx = key_idx[key];
-		if (idx===undefined) {console.log('err: no index for: ',key); err_cnt++; continue; }
-		let row = db[idx];
-		
-		if (row.msgstr === result) {ignore_cnt++; ignore_cnt_eq++; continue} // совпадение
-		if (!is_import_overwrite && row.msgstr !== '' && row.msgstr !== row.basic) {ignore_cnt++; ignore_cnt_forbid++; continue} // нельзя перезаписывать
-		if (is_import_mine) {
-			row.msgstr = result;
-			row.imported = '';
-			done_cnt++; //console.log(row);
-		} else {
-			if (row.imported === result) {ignore_cnt++; ignore_cnt_imp++; continue} // совпадение с уже импортированным
-			row.msgstr = result;
-			row.imported = result
-			done_cnt++;
-		}
-	}
+  let import_data = document.querySelector('#import_data').value;
+  let is_import_overwrite = document.querySelector('#is_import_overwrite').checked;
+  let is_import_mine = document.querySelector('#is_import_mine').checked;
+  
+  //Формируем индекс ключей (ассоциативный массив)
+  let key_idx = {};
+  for (let i=0;i<db.length;i++) key_idx[db[i].msgctxt] = i;
+  
+  //Для начала разделить данные на блоки
+  let blocks = import_data.replace(/\r/g,'').split('\n\n');
+  let err_cnt = 0;
+  let ignore_cnt = 0; ignore_cnt_eq=0; ignore_cnt_forbid=0; ignore_cnt_imp=0;
+  let done_cnt = 0;
+  //Далее необходимо по ключу выбрать только перевод
+  for(let i=0;i<blocks.length;i++) {
+    let lines = blocks[i].trim().split('\n');
+    while (lines.legnth > 0 && lines[0][0] == '#') lines.shift();
+    let key = '';
+    while (lines.length > 0) {
+      let s = lines[0]
+      lines.shift();
+      if (s.indexOf('msgctxt ') === 0) {
+        let m = s.match('"(.*)"')
+        if (m) key = m[1];
+        break;
+      }
+      if (s.indexOf('STRINGS.') === 0) {
+        key = s.trim()
+        break;
+      }
+    }
+    if (!key || lines.length==0) {console.log('err: no key!', lines); err_cnt++; continue; }
+    if (lines[0].indexOf('msgid ')===0) {
+      while (lines.length>0 && lines[0].indexOf('msgstr ')!==0) lines.shift();
+      if (lines.length>0) lines[0] = lines[0].substr(7);
+    }
+    let result = RemoveQuotes(lines)
+    let idx = key_idx[key];
+    if (idx===undefined) {console.log('err: no index for: ',key); err_cnt++; continue; }
+    let row = db[idx];
+    
+    if (row.msgstr === result) {ignore_cnt++; ignore_cnt_eq++; continue} // совпадение
+    if (!is_import_overwrite && row.msgstr !== '' && row.msgstr !== row.basic) {ignore_cnt++; ignore_cnt_forbid++; continue} // нельзя перезаписывать
+    if (is_import_mine) {
+      row.msgstr = result;
+      row.imported = '';
+      done_cnt++; //console.log(row);
+    } else {
+      if (row.imported === result) {ignore_cnt++; ignore_cnt_imp++; continue} // совпадение с уже импортированным
+      row.msgstr = result;
+      row.imported = result
+      done_cnt++;
+    }
+  }
   
   //Подсчёт импортированного
   block_version_imported = 0
@@ -706,11 +728,11 @@ function ImportData() {
   }
   UpdateVersion();
   
-	// Перезаписываем окно
-	IS_MODAL = false;
-	Show();
-	DoModal('Записано: ' + done_cnt + '<br>\n'
-		+'Проигнорировано: ' + ignore_cnt + '<br>\n'
+  // Перезаписываем окно
+  IS_MODAL = false;
+  Show();
+  DoModal('Записано: ' + done_cnt + '<br>\n'
+    +'Проигнорировано: ' + ignore_cnt + '<br>\n'
     +(function(){
       if (ignore_cnt === 0) return '';
       let arr = [];
@@ -719,8 +741,8 @@ function ImportData() {
       if (ignore_cnt_imp>0) arr.push('по совпадению с уже импортированным: '+ignore_cnt_imp);
       return '(' + arr.join('; ') + ')<br>\n';
     }())
-		+'Ошибок: ' + err_cnt + '<br>\n'
-	);
+    +'Ошибок: ' + err_cnt + '<br>\n'
+  );
   console.log('Imported '+done_cnt+' rows.');
 }
 
@@ -729,40 +751,40 @@ function ImportData() {
 
 
 function ExportData() {
-	let txt = document.querySelector('textarea.export')
-	if (!txt) return;
-	txt.select();
-	document.execCommand('copy');
+  let txt = document.querySelector('textarea.export')
+  if (!txt) return;
+  txt.select();
+  document.execCommand('copy');
 }
 
 var btnExport = document.getElementById('btnExport');
 // When the user clicks the button, open the modal 
 function SaveOrExport() {
-	//exportData = '';
-	if (IS_MODAL) return;
-	SaveData();
-	DoModal('<p><textarea class="export" style="height:250px">'+exportData+'</textarea><br><button onclick="ExportData()">Копировать</button></p>')
+  //exportData = '';
+  if (IS_MODAL) return;
+  SaveData();
+  DoModal('<p><textarea class="export" style="height:250px">'+exportData+'</textarea><br><button onclick="ExportData()">Копировать</button></p>')
 }
 btnExport.onclick = SaveOrExport;
 
 
 
 </script>
-	</div>
-	<div class="content">	
-		<div class="textarea-section">
-			<textarea class=main>Нужно включить JavaScript, чтобы функции UI заработали.</textarea>
-		</div>
-		<div class="other-section">
-			<h3><span id="msgxtxt">Welcome to Our Page</span></h3>
-			<!-- <p>This is the content area. We can add more content here.</p> -->
-		</div>
-	</div>
-	<div class="footer">
-		<button>Privacy</button>
-		<button>Terms</button>
-		<button>Help</button>
-	</div>
+  </div>
+  <div class="content"> 
+    <div class="textarea-section">
+      <textarea class=main>Нужно включить JavaScript, чтобы функции UI заработали.</textarea>
+    </div>
+    <div class="other-section">
+      <h3><span id="msgxtxt">Welcome to Our Page</span></h3>
+      <!-- <p>This is the content area. We can add more content here.</p> -->
+    </div>
+  </div>
+  <div class="footer">
+    <button>Privacy</button>
+    <button>Terms</button>
+    <button>Help</button>
+  </div>
 <script>
 var textarea = document.querySelector('textarea.main');
 var content = document.querySelector('.other-section');
@@ -771,38 +793,38 @@ var footer = document.querySelector('.footer');
 
 let NUM_NOW = 0;
 if (localStorage.num !== undefined) {
-	let num = localStorage.num - 0;
-	if (!isNaN(num) && num >=0 && num < db.length) {
-		NUM_NOW = num;
-	}
+  let num = localStorage.num - 0;
+  if (!isNaN(num) && num >=0 && num < db.length) {
+    NUM_NOW = num;
+  }
 }
 
 
 function UpdateButtons() {
-	let html = '';
-	
-	if (NUM_NOW > 0) html += '<button onclick="Prev()">Пред.</button>\n';
-	else html += '<button class="disabled">Пред.</button>\n';
-	
-	html += '<button onclick="SetNumber()">Номер</button>\n';
-	
-	html += '<button onclick="SearchBlock()">Поиск</button>\n';
-	
-	if (NUM_NOW < db.length-1) html += '<button onclick="Next()">След.</button>\n';
-	else html += '<button class="disabled">След.</button>\n';
-	
-	footer.innerHTML = html;
+  let html = '';
+  
+  if (NUM_NOW > 0) html += '<button onclick="Prev()">Пред.</button>\n';
+  else html += '<button class="disabled">Пред.</button>\n';
+  
+  html += '<button onclick="SetNumber()">Номер</button>\n';
+  
+  html += '<button onclick="SearchBlock()">Поиск</button>\n';
+  
+  if (NUM_NOW < db.length-1) html += '<button onclick="Next()">След.</button>\n';
+  else html += '<button class="disabled">След.</button>\n';
+  
+  footer.innerHTML = html;
 }
 
 function MaskTags(str) {
-	let s = str.replace(/</g, "&lt;")
-	return s.replace(/>/g, "&gt;")
+  let s = str.replace(/</g, "&lt;")
+  return s.replace(/>/g, "&gt;")
 }
 
 function LittleButtonSet(key, mem_num) {
-	return '<input type=button class="noImageButton" value="set" onclick="SetMem('+NUM_NOW+',\''+key+'\''+(mem_num!==undefined?','+mem_num:'')+')">'
-		+' <input type=button class="noImageButton" value="no tags" onclick="SetMem('+NUM_NOW+',\''+key+'\','+mem_num+',-1)">'
-		//+'<br>';
+  return '<input type=button class="noImageButton" value="set" onclick="SetMem('+NUM_NOW+',\''+key+'\''+(mem_num!==undefined?','+mem_num:'')+')">'
+    +' <input type=button class="noImageButton" value="no tags" onclick="SetMem('+NUM_NOW+',\''+key+'\','+mem_num+',-1)">'
+    //+'<br>';
 }
 
 
@@ -831,153 +853,153 @@ window.addEventListener('DOMContentLoaded', function() {
 //                  added  removed inserted moved   normal
 var MAY_COLORS = ['#0c0', '#c00', '#bf0', '#c50', '#999'];
 function replaceStarColor(text) {
-	return text.replace(/_STAR_COLOR_(\d+)_/g, (match, number) => {
-		const index = parseInt(number); // Переводим номер в индекс массива (начиная с 0)
-		//console.log('INDEX: ',index)
-		if (MAY_COLORS[index]) {
-			if (index < 4) return '<span style="color:#000;background-color:' + MAY_COLORS[index] + '"><b>';
-			else return '<span style="color:' + MAY_COLORS[4] + '">';
-		}
-		return match; // Возвращаем цвет, если он существует, иначе возвращаем исходный текст
-	}).replace(/_B_END_COLOR_STAR_/g, '</b></span>').replace(/_END_COLOR_STAR_/g, '</span>');
+  return text.replace(/_STAR_COLOR_(\d+)_/g, (match, number) => {
+    const index = parseInt(number); // Переводим номер в индекс массива (начиная с 0)
+    //console.log('INDEX: ',index)
+    if (MAY_COLORS[index]) {
+      if (index < 4) return '<span style="color:#000;background-color:' + MAY_COLORS[index] + '"><b>';
+      else return '<span style="color:' + MAY_COLORS[4] + '">';
+    }
+    return match; // Возвращаем цвет, если он существует, иначе возвращаем исходный текст
+  }).replace(/_B_END_COLOR_STAR_/g, '</b></span>').replace(/_END_COLOR_STAR_/g, '</span>');
 }
 
 function Show() { //console.log("Show()", NUM_NOW+1)
-	let num = NUM_NOW;
+  let num = NUM_NOW;
   if (is_initialized) {
     window.location.hash = ''+(num+1);
   }
-	let row = db[num];
-	textarea.value = row.msgstr;
-	let s = '';
-	//Формируем id и текущий английский
-	s += '<h3 id="msgctxt">'
-		+ (SETTINGS.show_block_num ? '['+(NUM_NOW+1)+'] ':'')
-		+ CheckShortKeyID(row.msgctxt)
-		+ '</h3>\n';
-	if (row.mem) { // Нужно применить алгоритм Майерса
-		let text2 = row.msgid; // new english
-		let text1 = row.mem[row.mem.length-1].msgid; // old english
-		
-		const diffResult = Diff.diffWordsWithSpace(text1, text2);
+  let row = db[num];
+  textarea.value = row.msgstr;
+  let s = '';
+  //Формируем id и текущий английский
+  s += '<h3 id="msgctxt">'
+    + (SETTINGS.show_block_num ? '['+(NUM_NOW+1)+'] ':'')
+    + CheckShortKeyID(row.msgctxt)
+    + '</h3>\n';
+  if (row.mem) { // Нужно применить алгоритм Майерса
+    let text2 = row.msgid; // new english
+    let text1 = row.mem[row.mem.length-1].msgid; // old english
+    
+    const diffResult = Diff.diffWordsWithSpace(text1, text2);
 
-		//Преобразуем результат - убираем ненужные цвета, перекрашиваем пробелы в нужные (если надо)
-		function processArray(array, prop_to_remove, prop_to_act) {
-			//Сначала создаём новый массив для прохода по нему
-			let arr=[];
-			for (let i=0;i<array.length; i++) {
-				let v = array[i]
-				if (array[i][prop_to_remove]) continue;
-				arr.push({value:v.value, removed:v.removed, added:v.added});
-			}
-			// Проходим по массиву и помечаем пробелы, которые находятся между удалёнными фрагментами
-			for (let i = 1; i < arr.length - 2; i++) {
-				// Проверяем, является ли текущий элемент пробелом
-				if (arr[i].value.match(/^[ <>.,;:=\\"']*$/) && arr[i-1][prop_to_act] && arr[i+1][prop_to_act]) {
-					arr[i][prop_to_act] = true;
-				}
-			}
-			
-			//Склеиваем однотипные элементы
-			const result = arr.reduce((acc, item) => {
-				if (item[prop_to_act]) {
-					if (acc.length && acc[acc.length - 1][prop_to_act]) {
-						acc[acc.length - 1].value += item.value;
-					} else {
-						//acc.push({ ...item });
+    //Преобразуем результат - убираем ненужные цвета, перекрашиваем пробелы в нужные (если надо)
+    function processArray(array, prop_to_remove, prop_to_act) {
+      //Сначала создаём новый массив для прохода по нему
+      let arr=[];
+      for (let i=0;i<array.length; i++) {
+        let v = array[i]
+        if (array[i][prop_to_remove]) continue;
+        arr.push({value:v.value, removed:v.removed, added:v.added});
+      }
+      // Проходим по массиву и помечаем пробелы, которые находятся между удалёнными фрагментами
+      for (let i = 1; i < arr.length - 2; i++) {
+        // Проверяем, является ли текущий элемент пробелом
+        if (arr[i].value.match(/^[ <>.,;:=\\"']*$/) && arr[i-1][prop_to_act] && arr[i+1][prop_to_act]) {
+          arr[i][prop_to_act] = true;
+        }
+      }
+      
+      //Склеиваем однотипные элементы
+      const result = arr.reduce((acc, item) => {
+        if (item[prop_to_act]) {
+          if (acc.length && acc[acc.length - 1][prop_to_act]) {
+            acc[acc.length - 1].value += item.value;
+          } else {
+            //acc.push({ ...item });
             acc.push(Object.assign({}, item));
-					}
-				} else {
-					//acc.push({ ...item });
+          }
+        } else {
+          //acc.push({ ...item });
           acc.push(Object.assign({}, item));
-				}
-				return acc;
-			}, []);
+        }
+        return acc;
+      }, []);
 
-			return result;
-		}
-		
-		//console.log(diffResult)
-		//console.log(processArray(diffResult,'removed','added'))
-		
-		//Помечаем перемещённые области
-		let arr2 = processArray(diffResult,'removed','added');
-		let arr1 = processArray(diffResult,'added','removed');
-		//Помечаем жёлтым повторяющиеся
-		for(let i=0;i<arr1.length;i++) {
-			if (!arr1[i].removed) continue;
-			for(let j=0;j<arr2.length;j++) {
-				if (!arr2[j].added) continue;
-				if (arr2[j].value === arr1[i].value && !arr2[j].moved && !arr1[i].moved) {
-					arr2[j].moved = true;
-					arr1[i].moved = true;
-				}
-			}
-		}
-		
+      return result;
+    }
+    
+    //console.log(diffResult)
+    //console.log(processArray(diffResult,'removed','added'))
+    
+    //Помечаем перемещённые области
+    let arr2 = processArray(diffResult,'removed','added');
+    let arr1 = processArray(diffResult,'added','removed');
+    //Помечаем жёлтым повторяющиеся
+    for(let i=0;i<arr1.length;i++) {
+      if (!arr1[i].removed) continue;
+      for(let j=0;j<arr2.length;j++) {
+        if (!arr2[j].added) continue;
+        if (arr2[j].value === arr1[i].value && !arr2[j].moved && !arr1[i].moved) {
+          arr2[j].moved = true;
+          arr1[i].moved = true;
+        }
+      }
+    }
+    
 
-		let htmlResult2 = arr2.map(part => {
-			const color_num = part.moved ? 2 : part.added ? 0 : part.removed ? 1 : 4;
-			//if (color_num === 1) return '';
-			const byte_part = '_STAR_COLOR_' + color_num + '_' + part.value + (color_num < 4 ? '_B_END_COLOR_STAR_' : '_END_COLOR_STAR_');
-			return byte_part;
-		}).join('');
-		let htmlResult1 = arr1.map(part => {
-			const color_num = part.moved ? 3 : part.added ? 0 : part.removed ? 1 : 4;
-			//if (color_num === 0) return '';
-			const byte_part = '_STAR_COLOR_' + color_num + '_' + part.value + (color_num < 4 ? '_B_END_COLOR_STAR_' : '_END_COLOR_STAR_');
-			return byte_part;
-		}).join('');		
+    let htmlResult2 = arr2.map(part => {
+      const color_num = part.moved ? 2 : part.added ? 0 : part.removed ? 1 : 4;
+      //if (color_num === 1) return '';
+      const byte_part = '_STAR_COLOR_' + color_num + '_' + part.value + (color_num < 4 ? '_B_END_COLOR_STAR_' : '_END_COLOR_STAR_');
+      return byte_part;
+    }).join('');
+    let htmlResult1 = arr1.map(part => {
+      const color_num = part.moved ? 3 : part.added ? 0 : part.removed ? 1 : 4;
+      //if (color_num === 0) return '';
+      const byte_part = '_STAR_COLOR_' + color_num + '_' + part.value + (color_num < 4 ? '_B_END_COLOR_STAR_' : '_END_COLOR_STAR_');
+      return byte_part;
+    }).join('');    
 
-		htmlResult2 = replaceStarColor(MaskTags(htmlResult2));
-		htmlResult1 = replaceStarColor(MaskTags(htmlResult1));
-		
-		s += '<p>' + LittleButtonSet('msgid') + '<br>' + htmlResult2 + '</p>\n';
-		
-		row.mem[row.mem.length-1].msgid_may = htmlResult1
-		
-	} else s += '<p>' + LittleButtonSet('msgid') + '<br>' + MaskTags(row.msgid) + '</p>\n';
-	//Добавляем перевод Klei
-	if (row.klei) {
-		s += '<p>' + LittleButtonSet('klei')
-			+ ' <span class="klei-img"></span>'
-			+ '<br><font class="klei-text">' + MaskTags(row.klei) + '</font></p>\n';
-	}
-	//Формируем память, если есть
-	if (row.mem) {
-		for(let i=row.mem.length-1; i>=0; i--) {
-			let m = row.mem[i];
-			s += '<h3><font color=#55f>MEM'+(row.mem.length==1?'':' '+row.mem.length-i)
-				+(row.mem.length > 1 && i === row.mem.length-1 ? ' (более новый)' : '')
-				+(row.mem.length > 1 && i === 0 ? ' (самый древний)' : '')
-				+':</font></h3>\n';
-			s += '<p>' + LittleButtonSet('msgid',i) + '<br>' + (m.msgid_may || MaskTags(m.msgid)) + '</p>\n';
-			s += '<p>' + LittleButtonSet('msgstr',i)
-				+ ' <span class="old-mem-img"></span>'
-				+ '<br><font class="mem-text">' + MaskTags(m.msgstr) + '</font></p>\n';
-		}
-	}
-	
-	content.innerHTML = s;
-	
-	UpdateButtons();
-	OnTextareaUpdate(true)
+    htmlResult2 = replaceStarColor(MaskTags(htmlResult2));
+    htmlResult1 = replaceStarColor(MaskTags(htmlResult1));
+    
+    s += '<p>' + LittleButtonSet('msgid') + '<br>' + htmlResult2 + '</p>\n';
+    
+    row.mem[row.mem.length-1].msgid_may = htmlResult1
+    
+  } else s += '<p>' + LittleButtonSet('msgid') + '<br>' + MaskTags(row.msgid) + '</p>\n';
+  //Добавляем перевод Klei
+  if (row.klei) {
+    s += '<p>' + LittleButtonSet('klei')
+      + ' <span class="klei-img"></span>'
+      + '<br><font class="klei-text">' + MaskTags(row.klei) + '</font></p>\n';
+  }
+  //Формируем память, если есть
+  if (row.mem) {
+    for(let i=row.mem.length-1; i>=0; i--) {
+      let m = row.mem[i];
+      s += '<h3><font color=#55f>MEM'+(row.mem.length==1?'':' '+row.mem.length-i)
+        +(row.mem.length > 1 && i === row.mem.length-1 ? ' (более новый)' : '')
+        +(row.mem.length > 1 && i === 0 ? ' (самый древний)' : '')
+        +':</font></h3>\n';
+      s += '<p>' + LittleButtonSet('msgid',i) + '<br>' + (m.msgid_may || MaskTags(m.msgid)) + '</p>\n';
+      s += '<p>' + LittleButtonSet('msgstr',i)
+        + ' <span class="old-mem-img"></span>'
+        + '<br><font class="mem-text">' + MaskTags(m.msgstr) + '</font></p>\n';
+    }
+  }
+  
+  content.innerHTML = s;
+  
+  UpdateButtons();
+  OnTextareaUpdate(true)
   FullReCountEdited(NUM_NOW)
   if (SETTINGS.is_autosave) {
     SaveData();
   }
   //console.log('Show done');
-	UpdateMapCanvas(NUM_NOW / db.length);
+  UpdateMapCanvas(NUM_NOW / db.length);
 }
 
 
 const CHECKERS = [
-	{
-		find_key: 'entomb',
-		find_eng_ex: /\bentomb\b/,
-		hint: 'Entomb - погребение, потому что "засыпание" ассоциируется со сном.',
-		check_rus: 'погреб',
-	},
+  {
+    find_key: 'entomb',
+    find_eng_ex: /\bentomb\b/,
+    hint: 'Entomb - погребение, потому что "засыпание" ассоциируется со сном.',
+    check_rus: 'погреб',
+  },
 ]
 
 
@@ -988,100 +1010,100 @@ const CHECKERS_STATUS = [];
 
 //Проверяем строку на соответствие разным рекомендациям
 function CheckConditions(data, str) {
-	//Entomb - погребение, потому что "засыпание" ассоциируется со сном.
-	//entity - объект
-	if (NUM_NOW !== _check_idx) {
-		_check_idx = NUM_NOW;
-		_check_key_lower = data.msgctxt.toLowerCase();
-		_check_eng_lower = data.msgid.toLowerCase();
-	}
-	
-	if (str === undefined) str = data.msgstr;
-	str = str.toLowerCase();
-	
-	for(let i=0; i < CHECKERS.length; i++) {
-		const flt = CHECKERS[i];
-		if (!(flt.find_key && _check_key_lower.indexOf(flt.find_key) !== -1
-			|| flt.find_key_ex && _check_key_lower.match(flt.find_key_ex)
-			|| flt.find_eng && _check_eng_lower.indexOf(flt.find_eng) !== -1
-			|| flt.find_eng_ex && _check_eng_lower.match(flt.find_eng_ex)
-		)) continue;
-	}
-	
+  //Entomb - погребение, потому что "засыпание" ассоциируется со сном.
+  //entity - объект
+  if (NUM_NOW !== _check_idx) {
+    _check_idx = NUM_NOW;
+    _check_key_lower = data.msgctxt.toLowerCase();
+    _check_eng_lower = data.msgid.toLowerCase();
+  }
+  
+  if (str === undefined) str = data.msgstr;
+  str = str.toLowerCase();
+  
+  for(let i=0; i < CHECKERS.length; i++) {
+    const flt = CHECKERS[i];
+    if (!(flt.find_key && _check_key_lower.indexOf(flt.find_key) !== -1
+      || flt.find_key_ex && _check_key_lower.match(flt.find_key_ex)
+      || flt.find_eng && _check_eng_lower.indexOf(flt.find_eng) !== -1
+      || flt.find_eng_ex && _check_eng_lower.match(flt.find_eng_ex)
+    )) continue;
+  }
+  
 }
 
 
 
 
 function areArrayValsEqual(arr1, arr2) {
-	return arr1.every(item => arr2.includes(item)) && arr2.every(item => arr1.includes(item));
+  return arr1.every(item => arr2.includes(item)) && arr2.every(item => arr1.includes(item));
 }
 
 
 function extractLinks(text) {
-	const regex = /<link=(.*?)>/g;
-	let matches;
-	const links = [];
+  const regex = /<link=(.*?)>/g;
+  let matches;
+  const links = [];
 
-	while ((matches = regex.exec(text)) !== null) {
-		let m = matches[1].trim().match(/^\\"(.*)\\"$/)
-		if (m) links.push(m[1]);
-		else return false; // error!
-	}
+  while ((matches = regex.exec(text)) !== null) {
+    let m = matches[1].trim().match(/^\\"(.*)\\"$/)
+    if (m) links.push(m[1]);
+    else return false; // error!
+  }
 
-	return links;
+  return links;
 }
 
 function ChangeKeyIDCol(col) {
-	let h3 = document.querySelector('#msgctxt')
-	if (h3) h3.style = 'color:'+col;
+  let h3 = document.querySelector('#msgctxt')
+  if (h3) h3.style = 'color:'+col;
 }
 
 let _col_id_now = -1;
 let _COLS_ID = ['#f00', '#c00', '#900', '#c00'];
 function OnTextareaUpdate(is_forced) { // is_forced - значит, что игнорируем кэш. То есть вызывается из Show()
-	let str = textarea.value;
-	let data = db[NUM_NOW]
-	if (str === data.msgstr && !is_forced) {
-		if (_col_id_now < 0) return;
-		_col_id_now = Math.floor((Date.now() / 305) % 4);
-		return ChangeKeyIDCol(_COLS_ID[_col_id_now]);
-	}
-	data.msgstr = str;
-	
-	CheckConditions(data, str);
-	
-	let text_color = '#0f0';
-	if (data.imported !== undefined && data.msgstr === data.imported) {
-		text_color = '#ff0';
-	} else if (data.msgstr === data.basic) {
+  let str = textarea.value;
+  let data = db[NUM_NOW]
+  if (str === data.msgstr && !is_forced) {
+    if (_col_id_now < 0) return;
+    _col_id_now = Math.floor((Date.now() / 305) % 4);
+    return ChangeKeyIDCol(_COLS_ID[_col_id_now]);
+  }
+  data.msgstr = str;
+  
+  CheckConditions(data, str);
+  
+  let text_color = '#0f0';
+  if (data.imported !== undefined && data.msgstr === data.imported) {
+    text_color = '#ff0';
+  } else if (data.msgstr === data.basic) {
     text_color = '#66f';
   }
-	textarea.style = 'color:'+text_color;
+  textarea.style = 'color:'+text_color;
   let is_edited = (text_color === '#0f0' && str !== '');
   //console.log('edited=',is_edited)
   QuickRedrawVersion(is_edited);
-	
-	_col_id_now = -1;
-	if (str === '') return ChangeKeyIDCol('#777');
+  
+  _col_id_now = -1;
+  if (str === '') return ChangeKeyIDCol('#777');
 
-	//проверка совпадения количества линков и самих ссылок
-	let eng = data.msgid;
-	
-	let eng_arr = extractLinks(eng)
-	if (eng_arr === false) { return ChangeKeyIDCol('#ff0');}
-	let str_arr = extractLinks(str)
-	if (str_arr === false) { return ChangeKeyIDCol('#f00');}
-	
-	if (eng_arr.length !== str_arr.length) {
-		_col_id_now = Math.floor((Date.now() / 305) % 4);
-		return ChangeKeyIDCol(_COLS_ID[_col_id_now]);
-	} else _col_id_now = -1;
-	
-	if (!areArrayValsEqual(eng_arr, str_arr)) return ChangeKeyIDCol('#f00');
-	return ChangeKeyIDCol('#aaa');
-	
-	
+  //проверка совпадения количества линков и самих ссылок
+  let eng = data.msgid;
+  
+  let eng_arr = extractLinks(eng)
+  if (eng_arr === false) { return ChangeKeyIDCol('#ff0');}
+  let str_arr = extractLinks(str)
+  if (str_arr === false) { return ChangeKeyIDCol('#f00');}
+  
+  if (eng_arr.length !== str_arr.length) {
+    _col_id_now = Math.floor((Date.now() / 305) % 4);
+    return ChangeKeyIDCol(_COLS_ID[_col_id_now]);
+  } else _col_id_now = -1;
+  
+  if (!areArrayValsEqual(eng_arr, str_arr)) return ChangeKeyIDCol('#f00');
+  return ChangeKeyIDCol('#aaa');
+  
+  
 }
 
 Show()
@@ -1089,9 +1111,9 @@ Show()
 let CURRENT_ENG_TAGS = undefined;
 let CURRENT_ENG_TAGS_now = undefined;
 function ReSaveTextarea() {
-	OnTextareaUpdate()
-	CURRENT_ENG_TAGS = undefined;
-	CURRENT_ENG_TAGS_now = undefined
+  OnTextareaUpdate()
+  CURRENT_ENG_TAGS = undefined;
+  CURRENT_ENG_TAGS_now = undefined
 }
 
 textarea.addEventListener('input', OnTextareaUpdate);
@@ -1100,381 +1122,381 @@ let textarea_timer = setInterval(OnTextareaUpdate,300);
 
 // Добавляем обработчик события keydown к элементу textarea
 textarea.addEventListener('keydown', function(event) {
-	// event.key содержит название нажатой клавиши
-	//console.log('Нажата клавиша: ' + event.keyCode);
-	var keyCode = event.keyCode
-	if (event.altKey) {
-		//let key = event.key
-		
-		// Для сочетаний клавиш вы можете использовать event.altKey, event.ctrlKey, и event.shiftKey
-		if (keyCode === 88) {
-			//console.log('Нажата комбинация Alt + X');
-			// Здесь можно добавить ваш код, который будет выполняться при нажатии Alt + C
-			let text = textarea.value;
+  // event.key содержит название нажатой клавиши
+  //console.log('Нажата клавиша: ' + event.keyCode);
+  var keyCode = event.keyCode
+  if (event.altKey) {
+    //let key = event.key
+    
+    // Для сочетаний клавиш вы можете использовать event.altKey, event.ctrlKey, и event.shiftKey
+    if (keyCode === 88) {
+      //console.log('Нажата комбинация Alt + X');
+      // Здесь можно добавить ваш код, который будет выполняться при нажатии Alt + C
+      let text = textarea.value;
 
-			// Получаем позиции начала и конца выделения
-			let startPos = textarea.selectionStart;
-			let endPos = textarea.selectionEnd;
+      // Получаем позиции начала и конца выделения
+      let startPos = textarea.selectionStart;
+      let endPos = textarea.selectionEnd;
 
-			// Разбиваем текст на три части
-			let before = text.substring(0, startPos);
-			let selected = text.substring(startPos, endPos);
-			let after = text.substring(endPos);
+      // Разбиваем текст на три части
+      let before = text.substring(0, startPos);
+      let selected = text.substring(startPos, endPos);
+      let after = text.substring(endPos);
 
-			//console.log('До: ' + before);
-			//console.log('Выделенный: ' + selected);
-			//console.log('После: ' + after);
-			if (after.match('^</color>')) return;
-			if (before.match('<color=#C38802>$')) return;
-			if (selected.match('</color>$')) return;
-			if (selected.match('^<color=#C38802>')) return;
-			
-			textarea.value = before + '<color=#C38802>' + selected + '</color>' + after;
-			textarea.selectionStart = startPos + 15;
-			textarea.selectionEnd = endPos + 15;
-		}
-		if (keyCode === 90) {
-			//console.log('Нажата комбинация Alt + X');
-			// Здесь можно добавить ваш код, который будет выполняться при нажатии Alt + C
-			let text = textarea.value;
+      //console.log('До: ' + before);
+      //console.log('Выделенный: ' + selected);
+      //console.log('После: ' + after);
+      if (after.match('^</color>')) return;
+      if (before.match('<color=#C38802>$')) return;
+      if (selected.match('</color>$')) return;
+      if (selected.match('^<color=#C38802>')) return;
+      
+      textarea.value = before + '<color=#C38802>' + selected + '</color>' + after;
+      textarea.selectionStart = startPos + 15;
+      textarea.selectionEnd = endPos + 15;
+    }
+    if (keyCode === 90) {
+      //console.log('Нажата комбинация Alt + X');
+      // Здесь можно добавить ваш код, который будет выполняться при нажатии Alt + C
+      let text = textarea.value;
 
-			// Получаем позиции начала и конца выделения
-			let startPos = textarea.selectionStart;
-			let endPos = textarea.selectionEnd;
+      // Получаем позиции начала и конца выделения
+      let startPos = textarea.selectionStart;
+      let endPos = textarea.selectionEnd;
 
-			// Разбиваем текст на три части
-			let before = text.substring(0, startPos);
-			let selected = text.substring(startPos, endPos);
-			let after = text.substring(endPos);
+      // Разбиваем текст на три части
+      let before = text.substring(0, startPos);
+      let selected = text.substring(startPos, endPos);
+      let after = text.substring(endPos);
 
-			//console.log('До: ' + before);
-			//console.log('Выделенный: ' + selected);
-			//console.log('После: ' + after);
-			if (after.match('^</color>')) return;
-			if (before.match('<color=#999999>$')) return;
-			if (selected.match('</color>$')) return;
-			if (selected.match('^<color=#999999>')) return;
-			
-			textarea.value = before + '<color=#999999>' + selected + '</color>' + after;
-			textarea.selectionStart = startPos + 15;
-			textarea.selectionEnd = endPos + 15;
-		}
-	}
-	if (event.ctrlKey) {
-		let move = (keyCode === 37 ? -1 : (keyCode === 39 ? 1 : 0));
-		if (move !== 0) {
-			if (!CURRENT_ENG_TAGS) { // анализируем английский вариант и создаём теги
-				const regex = /<(\w+)([^>]*)>/g;
-				const tags = [];
-				let match;
+      //console.log('До: ' + before);
+      //console.log('Выделенный: ' + selected);
+      //console.log('После: ' + after);
+      if (after.match('^</color>')) return;
+      if (before.match('<color=#999999>$')) return;
+      if (selected.match('</color>$')) return;
+      if (selected.match('^<color=#999999>')) return;
+      
+      textarea.value = before + '<color=#999999>' + selected + '</color>' + after;
+      textarea.selectionStart = startPos + 15;
+      textarea.selectionEnd = endPos + 15;
+    }
+  }
+  if (event.ctrlKey) {
+    let move = (keyCode === 37 ? -1 : (keyCode === 39 ? 1 : 0));
+    if (move !== 0) {
+      if (!CURRENT_ENG_TAGS) { // анализируем английский вариант и создаём теги
+        const regex = /<(\w+)([^>]*)>/g;
+        const tags = [];
+        let match;
 
-				let str = db[NUM_NOW].msgid
+        let str = db[NUM_NOW].msgid
 
-				while ((match = regex.exec(str)) !== null) {
-					let already_added = false;
-					let new_tag = match[1];
-					let new_attr = match[2].trim()
-					for(let i=0;i<tags.length;i++) if (tags[i].tag === new_tag && tags[i].attributes === new_attr) { already_added = true; break }
-					if (already_added) continue;
-					tags.push({
-						tag: new_tag,
-						attributes: new_attr
-					});
-				}				
+        while ((match = regex.exec(str)) !== null) {
+          let already_added = false;
+          let new_tag = match[1];
+          let new_attr = match[2].trim()
+          for(let i=0;i<tags.length;i++) if (tags[i].tag === new_tag && tags[i].attributes === new_attr) { already_added = true; break }
+          if (already_added) continue;
+          tags.push({
+            tag: new_tag,
+            attributes: new_attr
+          });
+        }       
 
-				CURRENT_ENG_TAGS = tags;
-			}
-			if (CURRENT_ENG_TAGS.length > 0) {
-				//двигаем позицию
-				if (CURRENT_ENG_TAGS_now == undefined) {
-					if (move > 0) CURRENT_ENG_TAGS_now = 0;
-					else CURRENT_ENG_TAGS_now = CURRENT_ENG_TAGS.length - 1;
-				} else {
-					CURRENT_ENG_TAGS_now += move;
-					if (CURRENT_ENG_TAGS_now < 0) CURRENT_ENG_TAGS_now = CURRENT_ENG_TAGS.length - 1;
-					else if (CURRENT_ENG_TAGS_now >= CURRENT_ENG_TAGS.length) CURRENT_ENG_TAGS_now = 0;
-				}
-				
-				// Вокруг выделенной области убираем старый тег, если есть
-				
-				let text = textarea.value;
-				// Получаем позиции начала и конца выделения
-				let startPos = textarea.selectionStart;
-				let endPos = textarea.selectionEnd;
-				// Разбиваем текст на три части
-				let before = text.substring(0, startPos);
-				let selected = text.substring(startPos, endPos);
-				let after = text.substring(endPos);
-				
-				//Удаляем теги непосредственно до и после выделения
-				let m1 = before.match(/<[^>]+>$/)
-				let m2 = after.match(/^<\/[^>]+>/)
-				if (m1 && m2) {
-					before = before.substring(0, before.length - m1[0].length)
-					after = after.substring(m2[0].length);
-				}
-				
-				//Вставляем новый тег
-				let data = CURRENT_ENG_TAGS[CURRENT_ENG_TAGS_now];
-				let space = (data.attributes[0] === '=' || data.attributes === '' ? '' : ' ')
-				before += '<' + data.tag + space + data.attributes + '>';
-				after = '</' + data.tag + '>' + after;
-				textarea.value = before + selected + after;
-				textarea.selectionStart = before.length;
-				textarea.selectionEnd = before.length + selected.length;
-				event.preventDefault();
-			}
-		}
-	}
+        CURRENT_ENG_TAGS = tags;
+      }
+      if (CURRENT_ENG_TAGS.length > 0) {
+        //двигаем позицию
+        if (CURRENT_ENG_TAGS_now == undefined) {
+          if (move > 0) CURRENT_ENG_TAGS_now = 0;
+          else CURRENT_ENG_TAGS_now = CURRENT_ENG_TAGS.length - 1;
+        } else {
+          CURRENT_ENG_TAGS_now += move;
+          if (CURRENT_ENG_TAGS_now < 0) CURRENT_ENG_TAGS_now = CURRENT_ENG_TAGS.length - 1;
+          else if (CURRENT_ENG_TAGS_now >= CURRENT_ENG_TAGS.length) CURRENT_ENG_TAGS_now = 0;
+        }
+        
+        // Вокруг выделенной области убираем старый тег, если есть
+        
+        let text = textarea.value;
+        // Получаем позиции начала и конца выделения
+        let startPos = textarea.selectionStart;
+        let endPos = textarea.selectionEnd;
+        // Разбиваем текст на три части
+        let before = text.substring(0, startPos);
+        let selected = text.substring(startPos, endPos);
+        let after = text.substring(endPos);
+        
+        //Удаляем теги непосредственно до и после выделения
+        let m1 = before.match(/<[^>]+>$/)
+        let m2 = after.match(/^<\/[^>]+>/)
+        if (m1 && m2) {
+          before = before.substring(0, before.length - m1[0].length)
+          after = after.substring(m2[0].length);
+        }
+        
+        //Вставляем новый тег
+        let data = CURRENT_ENG_TAGS[CURRENT_ENG_TAGS_now];
+        let space = (data.attributes[0] === '=' || data.attributes === '' ? '' : ' ')
+        before += '<' + data.tag + space + data.attributes + '>';
+        after = '</' + data.tag + '>' + after;
+        textarea.value = before + selected + after;
+        textarea.selectionStart = before.length;
+        textarea.selectionEnd = before.length + selected.length;
+        event.preventDefault();
+      }
+    }
+  }
 });
 //.ROOMS.CRITERIA.
 
 document.addEventListener('keydown', function(event) {
-	//console.log(event.key)
-	var keyCode = event.keyCode;
-	if (keyCode === 27 && IS_MODAL) {
-		CloseModal()
-	}
-	if (event.ctrlKey) {
-		if (keyCode === 83) { // Ctrl+S
-			// Save/export
-			SaveOrExport();
-			event.preventDefault();
-		}
-	}
+  //console.log(event.key)
+  var keyCode = event.keyCode;
+  if (keyCode === 27 && IS_MODAL) {
+    CloseModal()
+  }
+  if (event.ctrlKey) {
+    if (keyCode === 83) { // Ctrl+S
+      // Save/export
+      SaveOrExport();
+      event.preventDefault();
+    }
+  }
 }); //querySelector('body').
 
 
 function Prev() {
-	if (IS_MODAL) return;
-	if (NUM_NOW==0) return;
-	let next = NUM_NOW - 1;
-	if (SETTINGS.is_next_problem) {
-		while (true) { //console.log('prev=',next)
-			let row = db[next];
-			if (!row.msgstr || row.msgstr === '') break; // found!
-			if (next === 0) return; // halt
-			next--;
-		}
-	}
-	ReSaveTextarea()
-	NUM_NOW = next;
-	localStorage.num = NUM_NOW;
-	Show()
+  if (IS_MODAL) return;
+  if (NUM_NOW==0) return;
+  let next = NUM_NOW - 1;
+  if (SETTINGS.is_next_problem) {
+    while (true) { //console.log('prev=',next)
+      let row = db[next];
+      if (!row.msgstr || row.msgstr === '') break; // found!
+      if (next === 0) return; // halt
+      next--;
+    }
+  }
+  ReSaveTextarea()
+  NUM_NOW = next;
+  localStorage.num = NUM_NOW;
+  Show()
 }
 function Next() {
-	if (IS_MODAL) return;
-	if(NUM_NOW>=db.length-1) return;
-	let next = NUM_NOW + 1;
-	if (SETTINGS.is_next_problem) {
-		while (true) { //console.log('next=',next)
-			let row = db[next];
-			if (!row.msgstr || row.msgstr === '') break; // found!
-			if (next >= db.length-1) return; // halt
-			next++;
-		}
-	}
-	ReSaveTextarea()
-	NUM_NOW = next;
-	localStorage.num = NUM_NOW;
-	Show()
+  if (IS_MODAL) return;
+  if(NUM_NOW>=db.length-1) return;
+  let next = NUM_NOW + 1;
+  if (SETTINGS.is_next_problem) {
+    while (true) { //console.log('next=',next)
+      let row = db[next];
+      if (!row.msgstr || row.msgstr === '') break; // found!
+      if (next >= db.length-1) return; // halt
+      next++;
+    }
+  }
+  ReSaveTextarea()
+  NUM_NOW = next;
+  localStorage.num = NUM_NOW;
+  Show()
 }
 function GoToElement(num) {
-	if (IS_MODAL) return;
-	num = Math.round(num);
-	if(num>=db.length-1 || num<0) return;
-	if (SETTINGS.is_next_problem) {
-		while (true) { //console.log('next=',next)
-			let row = db[num];
-			if (!row.msgstr || row.msgstr === '') break; // found!
-			if (num >= db.length-1) return; // halt
-			num++;
-		}
-	}
-	ReSaveTextarea()
-	NUM_NOW = num;
-	localStorage.num = NUM_NOW;
-	Show()
+  if (IS_MODAL) return;
+  num = Math.round(num);
+  if(num>=db.length-1 || num<0) return;
+  if (SETTINGS.is_next_problem) {
+    while (true) { //console.log('next=',next)
+      let row = db[num];
+      if (!row.msgstr || row.msgstr === '') break; // found!
+      if (num >= db.length-1) return; // halt
+      num++;
+    }
+  }
+  ReSaveTextarea()
+  NUM_NOW = num;
+  localStorage.num = NUM_NOW;
+  Show()
 }
 function SetNumber() {
-	if (IS_MODAL) return;
-	DoModal('<p>Введите номер блока (от 1 до '+(db.length)+'):<br>'
-		+'<input type=text size=10 id="block_num" value="'+(NUM_NOW+1)+'"><br>'
-		+'<button onclick="SetNumberOK()">Принять</button></p>'
-	);
-	let input = document.getElementById('block_num');
-	input.addEventListener('keypress', function (e) {
+  if (IS_MODAL) return;
+  DoModal('<p>Введите номер блока (от 1 до '+(db.length)+'):<br>'
+    +'<input type=text size=10 id="block_num" value="'+(NUM_NOW+1)+'"><br>'
+    +'<button onclick="SetNumberOK()">Принять</button></p>'
+  );
+  let input = document.getElementById('block_num');
+  input.addEventListener('keypress', function (e) {
     if (e.keyCode === 13) {
       // Действия, которые нужно выполнить при нажатии Enter
-			//console.log('enter');
+      //console.log('enter');
       SetNumberOK()
     }
-	});
-	if (input) {
-		input.focus();
-		input.setSelectionRange(input.value.length, input.value.length);
-	}
+  });
+  if (input) {
+    input.focus();
+    input.setSelectionRange(input.value.length, input.value.length);
+  }
 }
 function SetNumberOK(num) { //console.log("SetNumberOK()")
-	if (!IS_MODAL) return console.log('err: not is modal');
-	let block_num = document.querySelector('#block_num')
-	let val = block_num && parseInt(block_num.value)
-	if (num !== undefined) val = num;
-	if (isNaN(val)) return console.log('err: is nan');
-	if (val<1||val>db.length) return console.log('err: out of range');
-	CloseModal()
-	ReSaveTextarea()
-	NUM_NOW = val-1;
-	localStorage.num = NUM_NOW;
-	Show();
+  if (!IS_MODAL) return console.log('err: not is modal');
+  let block_num = document.querySelector('#block_num')
+  let val = block_num && parseInt(block_num.value)
+  if (num !== undefined) val = num;
+  if (isNaN(val)) return console.log('err: is nan');
+  if (val<1||val>db.length) return console.log('err: out of range');
+  CloseModal()
+  ReSaveTextarea()
+  NUM_NOW = val-1;
+  localStorage.num = NUM_NOW;
+  Show();
 }
 function SetMem(num, key, mem_num, no_tags) {
-	if (IS_MODAL) return;
-	let text_to_insert;
-	if (mem_num!==undefined) text_to_insert = db[num].mem[mem_num][key];
-	else text_to_insert = db[num][key];
-	if (no_tags === -1) {
-		//text_to_insert = text_to_insert.replace('&lt;','<').replace('&gt;','>')
-		text_to_insert = removeHtmlTags(text_to_insert)
-		textarea.value += '\n' + text_to_insert
-	} else textarea.value = text_to_insert;
-	OnTextareaUpdate();
+  if (IS_MODAL) return;
+  let text_to_insert;
+  if (mem_num!==undefined) text_to_insert = db[num].mem[mem_num][key];
+  else text_to_insert = db[num][key];
+  if (no_tags === -1) {
+    //text_to_insert = text_to_insert.replace('&lt;','<').replace('&gt;','>')
+    text_to_insert = removeHtmlTags(text_to_insert)
+    textarea.value += '\n' + text_to_insert
+  } else textarea.value = text_to_insert;
+  OnTextareaUpdate();
 }
 let _cache_search_str = '';
 let _is_search_case, _is_search_keys_only, _is_search_text_only, _is_search_no_mem, _is_keep_tags, _is_no_trans, _is_search_current;
 function SearchBlock() {
-	if (IS_MODAL) return;
-	if (DoModal(true, 'uid_search_block')) {
-		document.getElementById('search_str').focus();
-		return; // Попытка вернуть старое модальное окно, которое просто скрыто.
-	}
-	DoModal('<p style="text-align:left;width:100%"><input style="width:100%" type="text" id="search_str" value="'+_cache_search_str+'"><br>'
-		+'<input type=checkbox id="is_search_case"'+(_is_search_case?' checked':'')+'> Учитывать регистр<br>'
-		+'<input type=checkbox id="is_search_current"'+(_is_search_current?' checked':'')+'> Учитывать текущий перевод<br>'
-		//+'<input type=checkbox id="is_keep_tags"'+(_is_keep_tags?' checked':'')+'> Без вырезания тегов<br>'
-		+'<input type=checkbox id="is_search_keys_only"'+(_is_search_keys_only?' checked':'')+'> Только ключи<br>'
-		+'<input type=checkbox id="is_search_text_only"'+(_is_search_text_only?' checked':'')+'> Только текст<br>'
-		+'<input type=checkbox id="is_search_no_mem"'+(_is_search_no_mem?' checked':'')+'> Только без старой памяти<br>'
-		+'<input type=checkbox id="is_no_trans"'+(_is_no_trans?' checked':'')+'> Только без текущего перевода<br>'
-		+'<button onclick="ButtonStartSearch()">Искать</button></p>'
-		+'<p id="search_results" style="text-align:left;width:100%"></p>'
-	);
-	document.getElementById('search_str').addEventListener('keypress', function (e) {
+  if (IS_MODAL) return;
+  if (DoModal(true, 'uid_search_block')) {
+    document.getElementById('search_str').focus();
+    return; // Попытка вернуть старое модальное окно, которое просто скрыто.
+  }
+  DoModal('<p style="text-align:left;width:100%"><input style="width:100%" type="text" id="search_str" value="'+_cache_search_str+'"><br>'
+    +'<input type=checkbox id="is_search_case"'+(_is_search_case?' checked':'')+'> Учитывать регистр<br>'
+    +'<input type=checkbox id="is_search_current"'+(_is_search_current?' checked':'')+'> Учитывать текущий перевод<br>'
+    //+'<input type=checkbox id="is_keep_tags"'+(_is_keep_tags?' checked':'')+'> Без вырезания тегов<br>'
+    +'<input type=checkbox id="is_search_keys_only"'+(_is_search_keys_only?' checked':'')+'> Только ключи<br>'
+    +'<input type=checkbox id="is_search_text_only"'+(_is_search_text_only?' checked':'')+'> Только текст<br>'
+    +'<input type=checkbox id="is_search_no_mem"'+(_is_search_no_mem?' checked':'')+'> Только без старой памяти<br>'
+    +'<input type=checkbox id="is_no_trans"'+(_is_no_trans?' checked':'')+'> Только без текущего перевода<br>'
+    +'<button onclick="ButtonStartSearch()">Искать</button></p>'
+    +'<p id="search_results" style="text-align:left;width:100%"></p>'
+  );
+  document.getElementById('search_str').addEventListener('keypress', function (e) {
     if (e.keyCode === 13) {
       // Действия, которые нужно выполнить при нажатии Enter
-			//console.log('enter');
+      //console.log('enter');
       ButtonStartSearch();
     }
-	});
-	document.getElementById('search_str').focus();
+  });
+  document.getElementById('search_str').focus();
 }
 function removeHtmlTags(inputString) {
-	//if (_is_keep_tags) return inputString;
+  //if (_is_keep_tags) return inputString;
   return inputString.replace(/<[^>]*>/g, "");
 }
 function ButtonStartSearch() {
-	if (!IS_MODAL) return console.log('err: not is modal');
-	let search_str = document.querySelector('#search_str').value;
-	_cache_search_str = search_str
-	let search_str_upper = search_str.toUpperCase();
-	if (search_str.length < 3) return console.log('err: search string is too short, need 3 characters');
-	let is_search_case = document.querySelector('#is_search_case').checked;
-	_is_search_case = is_search_case;
-	let is_search_current = document.querySelector('#is_search_current').checked;
-	_is_search_current = is_search_current;
-	//let is_keep_tags = document.querySelector('#is_keep_tags').checked;
-	//_is_keep_tags = is_keep_tags; console.log('_is_keep_tags',_is_keep_tags)
-	let is_search_keys_only = document.querySelector('#is_search_keys_only').checked;
-	_is_search_keys_only = is_search_keys_only;
-	let is_search_text_only = document.querySelector('#is_search_text_only').checked;
-	_is_search_text_only = is_search_text_only
-	let is_search_no_mem = document.querySelector('#is_search_no_mem').checked;
-	_is_search_no_mem = is_search_no_mem;
-	let is_no_trans = document.querySelector('#is_no_trans').checked;
-	_is_no_trans = is_no_trans;
-	let results = [];
-	let KEY_EXCLUDE;
-	//Обработка минуса (исключения)
-	if (is_search_keys_only) {
-		let arr = search_str_upper.trim().split(' -')
-		if (arr.length > 1) {
-			search_str = arr.shift().trim()
-			search_str_upper = search_str.toUpperCase();
-			for(let i=0; i < arr.length; i++) arr[i] = arr[i].trim();
-			KEY_EXCLUDE = arr;
-		}
-	}
-	//console.log('Search str: ',search_str);
-	//if (KEY_EXCLUDE) console.log('KEY_EXCLUDE: ',KEY_EXCLUDE);
-	for(let i=0;i<db.length;i++) {
-		let row = db[i];
-		if (is_search_no_mem && row.mem) continue;
-		if (is_no_trans && row.msgstr !== '') continue;
-		if (!row.notags_str) { // формируем общую строку для поиска по ней
-			let arr = [removeHtmlTags(row.msgid)];
-			if (row.klei) arr.push(removeHtmlTags(row.klei));
-			if (row.mem) row.mem.forEach(e => arr.push(removeHtmlTags(e.msgid), removeHtmlTags(e.msgstr)) );
-			row.notags_str = arr.join('\n');
-			row.notags_str_upper = row.notags_str.toUpperCase()
-		}
-		//Ищем в ключах
-		if (!is_search_text_only) {
-			if (row.msgctxt.indexOf(search_str_upper) !== -1) {
-				let is_excluded = false;
-				if (KEY_EXCLUDE) {
-					for (let j=0; j<KEY_EXCLUDE.length; j++) {
-						if (row.msgctxt.indexOf(KEY_EXCLUDE[j]) !== -1) {
-							//console.log(row.msgctxt  + ' contains ' + KEY_EXCLUDE[j])
-							is_excluded = true;
-							break;
-						}
-					}
-				}
-				if (!is_excluded) {
-					results.push(i);
-					continue
-				}
-			}
-		}
-		if (is_search_keys_only) continue;
-		if (is_search_case) {
-			if (row.notags_str.indexOf(search_str) !== -1) { results.push(i); continue }
-		} else { // !is_search_case - без учета регистра
-			//console.log(search_str_upper);
-			//console.log(row.notags_str_upper);
-			//console.log(row.notags_str_upper.indexOf(search_str_upper));
-			if (row.notags_str_upper.indexOf(search_str_upper) !== -1) { results.push(i); continue }
-			
-		}
-		if (is_search_current && row.msgstr !== '') {
-			let current_notags_str = removeHtmlTags(row.msgstr)
-			if (is_search_case) {
-				if (current_notags_str.indexOf(search_str) !== -1) { results.push(i); continue }
-			} else {
-				let current_notags_str_upper = current_notags_str.toUpperCase()
-				if (current_notags_str_upper.indexOf(search_str_upper) !== -1) { results.push(i); continue }
-			}
-		}
-		//if (i>5) break;
-	}
-	let result_strs = [];
-	for(let i=0;i<results.length;i++) {
-		let num=results[i]+1; // номер для отображения
-		let row = db[num-1];
-		let col = '';
-		if (row.mem) {
-			if (row.klei) col = (row.msgstr !== '') ? '#ed94cd' : '#a14e85';
-			else col = (row.msgstr !== '') ? '#9e94ff' : '#66f';
-		} else if (row.klei) {
+  if (!IS_MODAL) return console.log('err: not is modal');
+  let search_str = document.querySelector('#search_str').value;
+  _cache_search_str = search_str
+  let search_str_upper = search_str.toUpperCase();
+  if (search_str.length < 3) return console.log('err: search string is too short, need 3 characters');
+  let is_search_case = document.querySelector('#is_search_case').checked;
+  _is_search_case = is_search_case;
+  let is_search_current = document.querySelector('#is_search_current').checked;
+  _is_search_current = is_search_current;
+  //let is_keep_tags = document.querySelector('#is_keep_tags').checked;
+  //_is_keep_tags = is_keep_tags; console.log('_is_keep_tags',_is_keep_tags)
+  let is_search_keys_only = document.querySelector('#is_search_keys_only').checked;
+  _is_search_keys_only = is_search_keys_only;
+  let is_search_text_only = document.querySelector('#is_search_text_only').checked;
+  _is_search_text_only = is_search_text_only
+  let is_search_no_mem = document.querySelector('#is_search_no_mem').checked;
+  _is_search_no_mem = is_search_no_mem;
+  let is_no_trans = document.querySelector('#is_no_trans').checked;
+  _is_no_trans = is_no_trans;
+  let results = [];
+  let KEY_EXCLUDE;
+  //Обработка минуса (исключения)
+  if (is_search_keys_only) {
+    let arr = search_str_upper.trim().split(' -')
+    if (arr.length > 1) {
+      search_str = arr.shift().trim()
+      search_str_upper = search_str.toUpperCase();
+      for(let i=0; i < arr.length; i++) arr[i] = arr[i].trim();
+      KEY_EXCLUDE = arr;
+    }
+  }
+  //console.log('Search str: ',search_str);
+  //if (KEY_EXCLUDE) console.log('KEY_EXCLUDE: ',KEY_EXCLUDE);
+  for(let i=0;i<db.length;i++) {
+    let row = db[i];
+    if (is_search_no_mem && row.mem) continue;
+    if (is_no_trans && row.msgstr !== '') continue;
+    if (!row.notags_str) { // формируем общую строку для поиска по ней
+      let arr = [removeHtmlTags(row.msgid)];
+      if (row.klei) arr.push(removeHtmlTags(row.klei));
+      if (row.mem) row.mem.forEach(e => arr.push(removeHtmlTags(e.msgid), removeHtmlTags(e.msgstr)) );
+      row.notags_str = arr.join('\n');
+      row.notags_str_upper = row.notags_str.toUpperCase()
+    }
+    //Ищем в ключах
+    if (!is_search_text_only) {
+      if (row.msgctxt.indexOf(search_str_upper) !== -1) {
+        let is_excluded = false;
+        if (KEY_EXCLUDE) {
+          for (let j=0; j<KEY_EXCLUDE.length; j++) {
+            if (row.msgctxt.indexOf(KEY_EXCLUDE[j]) !== -1) {
+              //console.log(row.msgctxt  + ' contains ' + KEY_EXCLUDE[j])
+              is_excluded = true;
+              break;
+            }
+          }
+        }
+        if (!is_excluded) {
+          results.push(i);
+          continue
+        }
+      }
+    }
+    if (is_search_keys_only) continue;
+    if (is_search_case) {
+      if (row.notags_str.indexOf(search_str) !== -1) { results.push(i); continue }
+    } else { // !is_search_case - без учета регистра
+      //console.log(search_str_upper);
+      //console.log(row.notags_str_upper);
+      //console.log(row.notags_str_upper.indexOf(search_str_upper));
+      if (row.notags_str_upper.indexOf(search_str_upper) !== -1) { results.push(i); continue }
+      
+    }
+    if (is_search_current && row.msgstr !== '') {
+      let current_notags_str = removeHtmlTags(row.msgstr)
+      if (is_search_case) {
+        if (current_notags_str.indexOf(search_str) !== -1) { results.push(i); continue }
+      } else {
+        let current_notags_str_upper = current_notags_str.toUpperCase()
+        if (current_notags_str_upper.indexOf(search_str_upper) !== -1) { results.push(i); continue }
+      }
+    }
+    //if (i>5) break;
+  }
+  let result_strs = [];
+  for(let i=0;i<results.length;i++) {
+    let num=results[i]+1; // номер для отображения
+    let row = db[num-1];
+    let col = '';
+    if (row.mem) {
+      if (row.klei) col = (row.msgstr !== '') ? '#ed94cd' : '#a14e85';
+      else col = (row.msgstr !== '') ? '#9e94ff' : '#66f';
+    } else if (row.klei) {
       col = (row.msgstr !== '') ? '#ffcb74' : '#ff9944';
     } else { // no klei translation
       col = (row.msgstr !== '') ? '#a1ffa5' : '#4caf50';
     }
-		result_strs.push('<button onclick="SetNumberOK('+num+')"'+(col!=''?' style="background-color:'+col+'"':'')+'>Go</button> ['+num+'] ' + CheckShortKeyID(row.msgctxt))
-	}
-	document.querySelector('#search_results').innerHTML = ''
-		+ '<font size=-1><font color=#666>Найдено:</font> <font color=#999>' + result_strs.length + '</font></font><br>\n'
-		+ result_strs.join('<br>\n');
+    result_strs.push('<button onclick="SetNumberOK('+num+')"'+(col!=''?' style="background-color:'+col+'"':'')+'>Go</button> ['+num+'] ' + CheckShortKeyID(row.msgctxt))
+  }
+  document.querySelector('#search_results').innerHTML = ''
+    + '<font size=-1><font color=#666>Найдено:</font> <font color=#999>' + result_strs.length + '</font></font><br>\n'
+    + result_strs.join('<br>\n');
 }
 
 
